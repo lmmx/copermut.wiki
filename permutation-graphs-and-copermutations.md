@@ -12,7 +12,7 @@ The analogy goes like:
 - the lines on a permutation graph [applied over a knowledge graph, a.k.a. _ontology_] constitute modifications of a _patterning_ applied to concepts.
   - this metaphor gets deep and tricky, but thankfully there is already an extensive literature using "neural network" as a biological metaphor at the intersection of information theory and neuroscience.
 - Crossings ∴ have a subtle meaning, which I'm hoping to elucidate, but my initial induction* <sup>(hunch / conjecture / hypothesis / view)</sup>...
-  - \* abduction? <strike>deduction?</strike>
+  - \* abduction? <strike>deduction?</strike> <sup>`TODO:clarify`</sup>
 - ... is that there is an indication within this alteration of concept-structure of a shift in _attention_ of some overarching process, such as one that may be being deliberately carried out during a machine learning inference process (e.g. within [Hebbian](https://en.wikibooks.org/wiki/Artificial_Neural_Networks/Hebbian_Learning) [ANN](https://en.wikipedia.org/wiki/Artificial_neural_network) procedures, reweighting etc.).
   - see: Wiki - [Hebbian theory](https://en.wikipedia.org/wiki/Hebbian_theory) / Hebb's rule
   - NB: pattern analysis is more often unsupervised cf. classification more oft supervised.
