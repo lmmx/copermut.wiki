@@ -135,7 +135,6 @@
   - if you just put in data, words, you need to be able to extract 'how you generate a story'
     - man eats dog, or dog eats man. needs orientation [direction] in text to generate what kind of narrative to create
     - how narratives created is important. massive db still need to know... can generate an enormous amount of possible stories
-    - tri
 - Q: [from me] institutional repositories are limited, and if insight from aforementioned 'big datasets', 'big semantics' comes from full corpora then aren't we missing out on inter/national texts? Casey Bergman just left the university, and IIRC did one of the very few studies of full body of literature in Pubmed Central, noted that few people did this. Full texts are inaccessible due to OA concerns, publishers restrictions on mining - do you find this?
   - open to whom, other scientists, text miners can mine them
   - UK is in a very good position
