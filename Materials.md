@@ -7,7 +7,7 @@
 
     ![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Jul/permut-stat-meth-integr-app_1.jpg)  
 
-    > Preface, describes the book's aim
+    > Key point in introductory chapter: the [Minkowski metric distance](https://en.wikipedia.org/wiki/Minkowski_distance)
 
     ![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Jul/permut-stat-meth-integr-app_2.jpg)
       - 
