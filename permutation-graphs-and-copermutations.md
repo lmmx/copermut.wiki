@@ -21,8 +21,8 @@ A _copermutation_ has a distinct meaning in French <sup>†</sup>, a theological
 
 - <sup>†</sup> see:
   - Wiki.fr: [Bénéfice ecclésiastique](https://fr.wikipedia.org/wiki/Bénéfice_ecclésiastique)
-  - Wiktionary: [copermuter](https://fr.wiktionary.org/wiki/copermuter)
-  _"Dans le langage ecclésiastique, échanger un bénéfice contre un autre"_
+  - Wiktionary: [copermuter](https://fr.wiktionary.org/wiki/copermuter)  
+  _"Dans le langage ecclésiastique, échanger un bénéfice contre un autre"_  
   "In ecclesiastical language, to exchange a benefice (for/into) another [form]"
     - NB: first, note Pascal rejected mind/body dualism (`TODO:source`) and regarded man as 'automaton' (one could also say 'machinic') in a way that here is to be interpreted w.r.t. information theory [cf. theology]. He took from [biblical reading] [Ecclesiastes](https://en.wikipedia.org/wiki/Ecclesiastes), 'man is wretched because of his awareness through reason'. To me, this gives the term 'ecclesiastical' an information theoretical sense, and as such allows interpretation of 'copermutations' through further analogy. [`TODO:TBC`]
     - `TODO:translate` Wiki.fr: [Bénéfice ecclésiastique](https://fr.wikipedia.org/wiki/Bénéfice_ecclésiastique)
