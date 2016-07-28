@@ -1,8 +1,8 @@
-A wiki demonstrates a graph of connected concepts (though not a 'knowledge graph' in the strict sense of [ontology](https://en.wikipedia.org/wiki/Ontology_(information_science))) <sup>`TODO:verify`</sup>.
+A wiki demonstrates a graph of connected concepts (though not a 'knowledge graph' in the strict sense of [ontology](https://en.wikipedia.org/wiki/Ontology_(information_science))). <sup>`TODO:verify`</sup>
 
 A permutation graph can be applied to a network of concepts, but what's viewed are not nodes, nor edges of the graph of alterations made by a reordering, but rather what can be thought of as '_attentional verticals_': the edges that cross on a [linear projection, 1D] of the permutation against that structure which is permuted.
 
-[This analogy is likely unclear as I'll clarify in revision, and through graphical depiction]
+[This analogy is likely unclear as I'll clarify in revision, and through graphical depiction] <sup>`TODO:clarify`</sup>
 
 The analogy goes like:
 - in business terminology, 'vertical' is shorthand for 'vertical market' and has 2 implications:
