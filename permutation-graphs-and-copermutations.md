@@ -9,6 +9,10 @@ The analogy goes like:
   1. a population of interest (i.e. multiplicity, or a domain)
   2. specificity (i.e. direction of attention, or a restricted range)
 - ... (not sure if that's explained well)
+- the lines on a permutation graph [applied over a knowledge graph, a.k.a. _ontology_] constitute modifications of a _patterning applied to concepts_.
+- Crossings ∴ have a subtle meaning, which I'm hoping to elucidate, but my initial induction* <sup>(hunch / conjecture / hypothesis / view)</sup>...
+  - \* abduction? <strike>deduction?</strike>
+- ... is that there is an indication within this alteration of concept-structure of a shift in _attention_ of some overarching process, such as one that may be being deliberately carried out during a machine learning inference process (e.g. within neural net procedures, reweighting etc.).
 
 A copermutation has a different meaning in French, a theological concept which the likes of Pascal would surely have been aware of (benefices were removed around the time of the Reformation shortly predating Pascal's writings on combinations, permutations as projective geometry/combinatorics problems applied to probability.
 
