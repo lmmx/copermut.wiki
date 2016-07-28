@@ -9,12 +9,17 @@ The analogy goes like:
   1. a population of interest (i.e. multiplicity, or a domain)
   2. specificity (i.e. direction of attention, or a restricted range)
 - ... (not sure if that's explained well)
-- the lines on a permutation graph [applied over a knowledge graph, a.k.a. _ontology_] constitute modifications of a _patterning applied to concepts_.
+- the lines on a permutation graph [applied over a knowledge graph, a.k.a. _ontology_] constitute modifications of a _patterning_ applied to concepts.
+  - this metaphor gets deep and tricky, but thankfully there is already an extensive literature using "neural network" as a biological metaphor at the intersection of information theory and neuroscience.
 - Crossings ∴ have a subtle meaning, which I'm hoping to elucidate, but my initial induction* <sup>(hunch / conjecture / hypothesis / view)</sup>...
   - \* abduction? <strike>deduction?</strike>
-- ... is that there is an indication within this alteration of concept-structure of a shift in _attention_ of some overarching process, such as one that may be being deliberately carried out during a machine learning inference process (e.g. within neural net procedures, reweighting etc.).
+- ... is that there is an indication within this alteration of concept-structure of a shift in _attention_ of some overarching process, such as one that may be being deliberately carried out during a machine learning inference process (e.g. within [Hebbian](https://en.wikibooks.org/wiki/Artificial_Neural_Networks/Hebbian_Learning) [ANN]() procedures, reweighting etc.).
+  - see: Wiki - [Hebbian theory](https://en.wikipedia.org/wiki/Hebbian_theory) / Hebb's rule
+  - NB: pattern analysis is more often unsupervised whereas classification is supervised.
 
-A copermutation has a different meaning in French, a theological concept which the likes of Pascal would surely have been aware of (benefices were removed around the time of the Reformation shortly predating Pascal's writings on combinations, permutations as projective geometry/combinatorics problems applied to probability.
+A copermutation has a different meaning in French, a theological concept which the likes of Pascal would surely have been aware of as he intermingled his _Pensées_ later into a work entitled _An Apology for the Christian Religion_ - the century following the Reformation, during which benefices were removed 
+
+- Pascal's writings on combinations, permutations as projective geometry/combinatorics problems applied to probability are thus not entirely inseparable from the intriguingly similarly named concept of 'copermutations' (relating to the aforementioned [benefices](https://en.wikipedia.org/wiki/Benefice), a legal entity relating to land ownership - or more strictly [usufruct](https://en.wikipedia.org/wiki/Usufruct)).
 
 Pascal's fragmentary approach to writing (_liasses_, in modern French translated as 'bundle', 'batch', 'wad', 'unit-set', or 'sheaf') permitted and encouraged right up to the point of publication the free association of concepts such that the attention of the editor (_i.e._, the publisher) would rearrange sections and in turn their internal structure.
 
