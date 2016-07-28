@@ -2,7 +2,7 @@ A wiki demonstrates a graph of connected concepts.
 
 A permutation graph is a connected graph of concepts, but what's viewed are not nodes, nor edges of the graph of alterations made by a reordering, but rather what can be thought of as '_attentional verticals_': the edges that cross on a [linear projection, 1D] of the permutation against that structure which is permuted.
 
-[This analogy is likely unclear as I'll clarify in revision]
+[This analogy is likely unclear as I'll clarify in revision, and through graphical depiction]
 
 The analogy goes like:
 - in business terminology, 'vertical' is shorthand for 'vertical market' and has 2 implications:
