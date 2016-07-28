@@ -1,6 +1,6 @@
-A wiki demonstrates a graph of connected concepts.
+A wiki demonstrates a graph of connected concepts (though not a 'knowledge graph' in the strict sense of [ontology](https://en.wikipedia.org/wiki/Ontology_(information_science))) <sup>`TODO:verify`</sup>.
 
-A permutation graph is a connected graph of concepts, but what's viewed are not nodes, nor edges of the graph of alterations made by a reordering, but rather what can be thought of as '_attentional verticals_': the edges that cross on a [linear projection, 1D] of the permutation against that structure which is permuted.
+A permutation graph can be applied to a network of concepts, but what's viewed are not nodes, nor edges of the graph of alterations made by a reordering, but rather what can be thought of as '_attentional verticals_': the edges that cross on a [linear projection, 1D] of the permutation against that structure which is permuted.
 
 [This analogy is likely unclear as I'll clarify in revision, and through graphical depiction]
 
@@ -26,8 +26,8 @@ A _copermutation_ has a distinct meaning in French <sup>†</sup>, a theological
     >  _"Dans le langage ecclésiastique, échanger un bénéfice contre un autre"_  
   "In ecclesiastical language, to exchange a benefice (for/into) another [form]"  
 
-  - NB: first, note Pascal rejected mind/body dualism (`TODO:source`) and regarded man as 'automaton' (one could also say 'machinic') in a way that here is to be interpreted w.r.t. information theory [cf. theology]. He took from [biblical reading] [Ecclesiastes](https://en.wikipedia.org/wiki/Ecclesiastes), 'man is wretched because of his awareness through reason'. To me, this gives the term 'ecclesiastical' an information theoretical sense, and as such allows interpretation of 'copermutations' through further analogy. [`TODO:TBC`]
-    - `TODO:translate` Wiki.fr: [Bénéfice ecclésiastique](https://fr.wikipedia.org/wiki/Bénéfice_ecclésiastique)
+  - NB: first, note Pascal rejected mind/body dualism <sup>`TODO:source`</sup> and regarded man as 'automaton' (one could also say 'machinic') in a way that here is to be interpreted w.r.t. information theory [cf. theology]. He took from [biblical reading] [Ecclesiastes](https://en.wikipedia.org/wiki/Ecclesiastes), 'man is wretched because of his awareness through reason'. To me, this gives the term 'ecclesiastical' an information theoretical sense, and as such allows interpretation of 'copermutations' through further analogy. <sup>`TODO:TBC`</sup>
+    - <sup>`TODO:translate`</sup> Wiki.fr: [Bénéfice ecclésiastique](https://fr.wikipedia.org/wiki/Bénéfice_ecclésiastique)
 
 - Pascal's writings on combinations, permutations as projective geometry/combinatorics problems applied to probability are thus not entirely inseparable from the intriguingly similarly named concept of 'copermutations' (relating to the aforementioned [benefices](https://en.wikipedia.org/wiki/Benefice), a legal entity relating to land ownership - or more strictly [usufruct](https://en.wikipedia.org/wiki/Usufruct)).
 
