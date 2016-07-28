@@ -17,7 +17,7 @@ The analogy goes like:
   - see: Wiki - [Hebbian theory](https://en.wikipedia.org/wiki/Hebbian_theory) / Hebb's rule
   - NB: pattern analysis is more often unsupervised cf. classification more oft supervised.
 
-A _copermutation_ has a distinct meaning in French <sup>†</sup>, a theological concept which the likes of Pascal would surely have been aware of as he intermingled his _Pensées_ later into a work entitled _An Apology for the Christian Religion_ - the century following the Reformation, during which benefices were removed
+A _copermutation_ has a distinct meaning in French <sup>†</sup>, a theological concept which the likes of Pascal would surely have been aware of as he intermingled his _Pensées_ later into a work entitled _An Apology for the Christian Religion_ - the century following [the Reformation](https://en.wikipedia.org/wiki/Protestant_Reformation), during which benefices were removed
 
 - <sup>†</sup> see:
   - Wiki.fr: [Bénéfice ecclésiastique](https://fr.wikipedia.org/wiki/Bénéfice_ecclésiastique)
