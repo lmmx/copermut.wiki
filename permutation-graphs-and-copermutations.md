@@ -15,7 +15,7 @@ The analogy goes like:
   - \* abduction? <strike>deduction?</strike>
 - ... is that there is an indication within this alteration of concept-structure of a shift in _attention_ of some overarching process, such as one that may be being deliberately carried out during a machine learning inference process (e.g. within [Hebbian](https://en.wikibooks.org/wiki/Artificial_Neural_Networks/Hebbian_Learning) [ANN](https://en.wikipedia.org/wiki/Artificial_neural_network) procedures, reweighting etc.).
   - see: Wiki - [Hebbian theory](https://en.wikipedia.org/wiki/Hebbian_theory) / Hebb's rule
-  - NB: pattern analysis is more often unsupervised whereas classification is supervised.
+  - NB: pattern analysis is more often unsupervised cf. classification more oft supervised.
 
 A copermutation has a different meaning in French, a theological concept which the likes of Pascal would surely have been aware of as he intermingled his _Pensées_ later into a work entitled _An Apology for the Christian Religion_ - the century following the Reformation, during which benefices were removed 
 
