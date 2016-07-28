@@ -27,7 +27,7 @@ A _copermutation_ has a distinct meaning in French <sup>†</sup>, a theological
   "In ecclesiastical language, to exchange a benefice (for/into) another [form]"  
 
   - NB: first, note Pascal rejected mind/body dualism <sup>`TODO:source`</sup> and regarded man as 'automaton' (one could also say 'machinic') in a way that here is to be interpreted w.r.t. information theory [cf. theology]. He took from [biblical reading] [Ecclesiastes](https://en.wikipedia.org/wiki/Ecclesiastes), 'man is wretched because of his awareness through reason'. To me, this gives the term 'ecclesiastical' an information theoretical sense, and as such allows interpretation of 'copermutations' through further analogy. <sup>`TODO:TBC`</sup>
-    - <sup>`TODO:translate`</sup> Wiki.fr: [Bénéfice ecclésiastique](https://fr.wikipedia.org/wiki/Bénéfice_ecclésiastique)
+    - Wiki.fr: [Bénéfice ecclésiastique](https://fr.wikipedia.org/wiki/Bénéfice_ecclésiastique) <sup>`TODO:translate`</sup>
 
 - Pascal's writings on combinations, permutations as projective geometry/combinatorics problems applied to probability are thus not entirely inseparable from the intriguingly similarly named concept of 'copermutations' (relating to the aforementioned [benefices](https://en.wikipedia.org/wiki/Benefice), a legal entity relating to land ownership - or more strictly [usufruct](https://en.wikipedia.org/wiki/Usufruct)).
 
