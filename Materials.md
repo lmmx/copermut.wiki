@@ -7,7 +7,7 @@
 
     ![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Jul/permut-stat-meth-integr-app_1.jpg)  
 
-    > Key point in introductory chapter: the [Minkowski metric distance](https://en.wikipedia.org/wiki/Minkowski_distance)
+    > Key point in introductory chapter: _the [Minkowski metric distance](https://en.wikipedia.org/wiki/Minkowski_distance)_
 
     ![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Jul/permut-stat-meth-integr-app_2.jpg)
       - 
