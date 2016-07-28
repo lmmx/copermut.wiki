@@ -13,23 +13,11 @@ The analogy goes like:
 - ... (not sure if that's explained well)
 - the lines on a permutation graph [applied over a knowledge graph, a.k.a. _ontology_] constitute modifications of a _patterning_ applied to concepts.
   - this metaphor gets deep and tricky, but thankfully there is already an extensive literature using "neural network" as a biological metaphor at the intersection of information theory and neuroscience.
-- Crossings ∴ have a subtle meaning, which I'm hoping to elucidate, but my initial induction* <sup>(hunch / conjecture / hypothesis / view)</sup>...
-  - \* abduction? <strike>deduction?</strike> <sup>`TODO:clarify`</sup>
-- ... is that there is an indication within this alteration of concept-structure of a shift in _attention_ of some overarching process, such as one that may be being deliberately carried out during a machine learning inference process (e.g. within [Hebbian](https://en.wikibooks.org/wiki/Artificial_Neural_Networks/Hebbian_Learning) [ANN](https://en.wikipedia.org/wiki/Artificial_neural_network) procedures, reweighting etc.).
+- Crossings ∴ have a subtle meaning, which I'm hoping to elucidate, but my initial induction* is that there is an indication within this alteration of concept-structure of a shift in _attention_ of some overarching process, such as one that may be being deliberately carried out during a machine learning inference process (e.g. within [Hebbian](https://en.wikibooks.org/wiki/Artificial_Neural_Networks/Hebbian_Learning) [ANN](https://en.wikipedia.org/wiki/Artificial_neural_network) procedures, reweighting etc.).
   - see: Wiki - [Hebbian theory](https://en.wikipedia.org/wiki/Hebbian_theory) / Hebb's rule
   - NB: pattern analysis is more often unsupervised cf. classification more oft supervised.
 
 A _copermutation_ has a distinct meaning in French <sup>†</sup>, a theological concept which the likes of Pascal would surely have been aware of as he intermingled his _Pensées_ later into a work entitled _An Apology for the Christian Religion_ - the century following [the Reformation](https://en.wikipedia.org/wiki/Protestant_Reformation), during which [benefices](https://en.wikipedia.org/wiki/Benefice) (rewards for the clergy) were removed
-
-- <sup>†</sup> see:
-  - Wiki.fr: [Bénéfice ecclésiastique](https://fr.wikipedia.org/wiki/Bénéfice_ecclésiastique)
-  - Wiktionary: [copermuter](https://fr.wiktionary.org/wiki/copermuter)
-
-    >  _"Dans le langage ecclésiastique, échanger un bénéfice contre un autre"_  
-  "In ecclesiastical language, to exchange a benefice (for/into) another [form]"  
-
-  - NB: first, note Pascal rejected mind/body dualism <sup>`TODO:source`</sup> and regarded man as 'automaton' (one could also say 'machinic') in a way that here is to be interpreted w.r.t. information theory [cf. theology]. He took from [biblical reading] [Ecclesiastes](https://en.wikipedia.org/wiki/Ecclesiastes), 'man is wretched because of his awareness through reason'. To me, this gives the term 'ecclesiastical' an information theoretical sense, and as such allows interpretation of 'copermutations' through further analogy. <sup>`TODO:TBC`</sup>
-    - Wiki.fr: [Bénéfice ecclésiastique](https://fr.wikipedia.org/wiki/Bénéfice_ecclésiastique) <sup>`TODO:translate`</sup>
 
 - Pascal's writings on combinations, permutations as projective geometry/combinatorics problems applied to probability are thus not entirely inseparable from the intriguingly similarly named concept of 'copermutations' (relating to the aforementioned [benefices](https://en.wikipedia.org/wiki/Benefice), a legal entity relating to land ownership - or more strictly [usufruct](https://en.wikipedia.org/wiki/Usufruct)).
 
@@ -40,3 +28,17 @@ This approach has a deep and beautiful significance for his work, and in an age 
 - - -
 
 Web project forthcoming.
+
+- - -
+
+- \* abduction? <strike>deduction?</strike> <sup>`TODO:clarify`</sup>
+  - (hunch / conjecture / hypothesis / view)
+- <sup>†</sup> see:
+  - Wiki.fr: [Bénéfice ecclésiastique](https://fr.wikipedia.org/wiki/Bénéfice_ecclésiastique)
+  - Wiktionary: [copermuter](https://fr.wiktionary.org/wiki/copermuter)
+
+    >  _"Dans le langage ecclésiastique, échanger un bénéfice contre un autre"_  
+  "In ecclesiastical language, to exchange a benefice (for/into) another [form]"  
+
+  - NB: first, note Pascal rejected mind/body dualism <sup>`TODO:source`</sup> and regarded man as 'automaton' (one could also say 'machinic') in a way that here is to be interpreted w.r.t. information theory [cf. theology]. He took from [biblical reading] [Ecclesiastes](https://en.wikipedia.org/wiki/Ecclesiastes), 'man is wretched because of his awareness through reason'. To me, this gives the term 'ecclesiastical' an information theoretical sense, and as such allows interpretation of 'copermutations' through further analogy. <sup>`TODO:TBC`</sup>
+    - Wiki.fr: [Bénéfice ecclésiastique](https://fr.wikipedia.org/wiki/Bénéfice_ecclésiastique) <sup>`TODO:translate`</sup>
