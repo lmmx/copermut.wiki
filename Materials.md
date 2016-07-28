@@ -3,7 +3,7 @@
 - "[Permutation Statistical Methods: An Integrated Approach](http://link.springer.com/book/10.1007%2F978-3-319-28770-6)" published in May
   - Screenshots [via tweet](https://twitter.com/permutans/status/758366835494555648)  
 
-    > Preface: _“much of statistical analysis can be integrated and condensed into a small set of methods that unify many conventional tests and measures under a common rubric”_
+    > Preface: _“much of statistical analysis can be integrated/condensed into a small set of methods that unify many conventional tests and measures under a common rubric”_
 
     ![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Jul/permut-stat-meth-integr-app_1.jpg)  
 
