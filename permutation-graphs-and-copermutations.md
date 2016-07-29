@@ -1,6 +1,6 @@
 A wiki demonstrates a graph of connected concepts (though not a 'knowledge graph' in the strict sense of [ontology](https://en.wikipedia.org/wiki/Ontology_(information_science))). <sup>`TODO:verify`</sup>
 
-A [permutation graph](https://en.wikipedia.org/wiki/Permutation_graph) can be applied to a network of concepts, but what's viewed are not nodes, nor edges of the graph of alterations made by a reordering, but rather what can be thought of as '_attentional verticals_': the edges that cross on a matching diagram of the permutation against that structure which is permuted.
+A [permutation graph](https://en.wikipedia.org/wiki/Permutation_graph) can be applied to a network of concepts, but what's subsequently viewed are not nodes from the original concept map, nor edges of the graph of alterations made by a reordering (the 2 intuitive features of regular graphs), but rather: the edges that cross on a matching diagram of the permutation against that structure which is permuted. Understanding this, I interpret them for a knowledge graph as '_attentional verticals_'.
 
 [<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Permutation_graph.svg/300px-Permutation_graph.svg.png" style="float:right;" />](https://en.wikipedia.org/wiki/Permutation_graph)
 
