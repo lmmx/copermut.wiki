@@ -1,4 +1,4 @@
-For background, see source work of 2015 patent on [graph cut approximation](Graph-cut-approximation), work in electronics by I. T. Frisch 
+For background, see source work of 2015 patent on [[graph cut approximation]], work in electronics by I. T. Frisch 
 
 <!--
 @book{book:frisch94,
