@@ -167,3 +167,7 @@
 ## Resources
 
 - NYT, [What Is Distant Reading?](http://www.nytimes.com/2011/06/26/books/review/the-mechanic-muse-what-is-distant-reading.html?_r=0)
+
+## Footnotes, deviations and linkbacks
+
+- [[Attentional verticals]], concept written up following the talk relating to direction and dimensions of mental attention, considered as an inference process using terminology of marketing/business management ("[[verticals]]").
