@@ -6,6 +6,6 @@
 
 - - -
 
-See: [I. T. Frisch]()
+See: [[I. T. Frisch resources]]
 
 via Wiki: [Graph cuts in computer vision](https://en.wikipedia.org/wiki/Graph_cuts_in_computer_vision)
