@@ -11,6 +11,10 @@ No instances of the word "copermutation" on arXiv.
 ![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Jul/saunders-schneider-79-gordan-stiemke-theorem-abstract.png)
 ![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Jul/saunders-schneider-79-gordan-stiemke-theorem-copermutation-matrix.png)
 3. Gavril (2007) [3D-interval-filament graphs](http://dx.doi.org/10.1016/j.dam.2007.08.006) <sup>`TODO:expand`</sup>
-  - interestingly this cites Pavel Pevzner's bioinformatics algorithms work <sup>`TODO:explore`</sup>  
+  - interestingly this cites Pavel Pevzner's bioinformatics algorithms work, as an example of application in genetics, ecology, ... <sup>`TODO:explore`</sup>  
 
->  for permutation graphs: a graph GA is a permutation graph iff both GA and co GA are comparability graphs iff GA   is an intersection graph of linear segments between two vertical parallel segments L1, L2. We define a filament as the union of linear segments in a family _ff_ fulfilling that ⋃<sub>_c∈ff_ </sub>c is continuous. As above, we can define 3D-interval-filament graphs for permutation graphs, called 3D-permutation filament graphs (copermutation graphs are permutation graphs) and the equivalent permutation overlap graphs.
+>  for permutation graphs: a graph GA is a permutation graph iff both GA and co GA are comparability graphs iff GA   is an intersection graph of linear segments between two vertical parallel segments L1, L2. We define a filament as the union of linear segments in a family _ff_ fulfilling that ⋃<sub>_c∈ff_ </sub>c is continuous. As above, we can define 3D-interval-filament graphs for permutation graphs, called 3D-permutation filament graphs (copermutation graphs are permutation graphs [6]) and the equivalent permutation overlap graphs.
+
+  - reference 6 here is to:
+    - S. Even, A. Pnueli, A. Lempel (1972) [Permutation graphs and transitive graphs](http://dl.acm.org/citation.cfm?id=321710), _J. Assoc. Comput. Mach._ 19, 400–410  
+  - ...but there's no use of the word _copermutation_ there.
