@@ -10,6 +10,6 @@
 
 - - -
 
-#### Q: smart dust is apparently not actually being discussed at conferences [asked B Adryan who attends industry events].
+#### * smart dust is apparently not actually being discussed at conferences [asked B Adryan who attends industry events].
 - See: [[Boris Adryan ML Café Sci at ESOF 2016]]
   - A: true, but these things are asymptotic, computing things trend towards ubiquity
