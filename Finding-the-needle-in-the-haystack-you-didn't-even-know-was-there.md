@@ -90,12 +90,14 @@
   - using text, but also using other sources (non-textual)
     - can use different weights for certain figures, how many times person cited, and who has published etc.
     - don't just throw stuff, rank how probable it is
+
 #### Q: Machine learning...
   - we use a lot of ML ([_confirmed everyone knows what that is_] - decomposing features into elements that make a child learn
   - in text mining, observing how people express something: ask a scientist what it means [supervised annotation]
   - looking at elements that can replicate automatically an understanding without specification
   - if we change a ML model, can very easily retrain
   - Machine translation was big in the 80s, lots of funding (lots of _European_ funding!), but had to write many rules, this is a different kind of understanding
+
 #### Q: could you contrast with IBM Watson?
   - What IBM did at the time used a huge database, like a brute force analysis, extracting named entity relations, but a lot of whatthey have done was to create a mega database ("we don't have the capacity...")
   - Scale, but also specificity, we call 'sublanguages' harking back to early days of computational linguistics
@@ -103,28 +105,34 @@
     - e.g. clinical, biological, news
     - Frames of knowledge was specified by queries
     - Meteorological translation in Canada (bilingual)
+
 #### Q: how generic could this be made?
   - it's hard: "[domain adaptation](https://en.wikipedia.org/wiki/Domain_adaptation)"
   - early efforts without this had very bad performance
   - tuning, and that's something we do a lot
+
 #### Q: in terms of tools, what sort of tools would you use for a 100 page document?
   - depends... needs and requirements
 - ...Q: pattern would emerge, wouldn't know what you were looking for
   - you'd know what level: build a database for instance, topics
   - you have to think about what you want to find, putting tools together
+
 #### Q: what languages?
   - A: doesn't matter, C, C++, Python, Java (use a lot of Java, but initially C)
   - very early days used Prolog
   - PL on lower level of your ability - doesn't matter, whatever makes you comfortable
+
 #### Q: these domains, e.g. cultural, used both to exclude and include people in particular domain. If I came from outside I could learn or they would use that to manipulate my understanding, and what would you do - try and make peace?
   - what you're saying is, if we can use TDM to exclude people... it's not a tool of doing that... it's a method to find information to eliminate or include
   - not responsible for that, just providing information and just provide or exclude
   - not a fight but a choice, systems are making recommendations
+
 #### Q: saying in 80s working on inference systems, lot of knowledge capture, is that still a large part?
   - we do, when training ML, to build systems that are precise and respond to users' requirements
   - we use ontologies a lot, and other resources, dictionaries [databases] sources of wisdom from domain experts
   - first step: ontologies mostly manually constructed, then we talk to researchers, interact with them to improve tools
   - first step of unsupervised knowledge
+
 #### Q: Why biological sciences particularly receptive?
   - semantic stuff that Google bag of words
   - "vector", "cut", mean different things
@@ -132,11 +140,13 @@
   - _REFINE_: Representing Evidence for Interacting Network Elements, let us make networks and mark up with evidence
   - comes down to efficiency
   - system reducing the workload, and looking at systematic links to start making assumptions, mine past systematically
+
 #### Q: if we don't have time to read, why write? Why not just enter data in a systematic way?
   - data could be interpreted in different ways is one thing
   - if you just put in data, words, you need to be able to extract 'how you generate a story'
     - man eats dog, or dog eats man. needs orientation [direction] in text to generate what kind of narrative to create
     - how narratives created is important. massive db still need to know... can generate an enormous amount of possible stories
+
 #### Q: [from me] institutional repositories are limited, and if insight from aforementioned 'big datasets', 'big semantics' comes from full corpora then aren't we missing out on inter/national texts? Casey Bergman just left the university, and IIRC did one of the very few studies of full body of literature in Pubmed Central, noted that few people did this. Full texts are inaccessible due to OA concerns, publishers restrictions on mining - do you find this?
   - open to whom, other scientists, text miners can mine them
   - UK is in a very good position
@@ -148,14 +158,18 @@
     - e.g. mining clinical trials, most important things were missing
     - cannot develop drugs because don't have information on clinical trials
     - companies do have them but costs millions in deals with pharma and publishers
+
 #### Q: when a researcher comes to you and says 'do this search', what do you go back with?
   - it depends on needs, can provide systems or big databases, or even a combination of tools that can run on the documents they're interested in
   - very rarely we come and give a script: it's difficult to run a text mining process, most of the time people are interested in the output
   - most time consuming part is the learning process, building resources with the knowledge of the scientist
   - end result, the data associated to generate something
+
 #### Q: Copyright, AMD IP was on legs, notebooks walked out the door. Only have public knowledge, what's above the guy's necks. I may let on knowledge into the public domain.
   - Ontologies and public domain is one source. In chemistry and other areas, people are mining labs' notebooks, depending if they're available, if they're machine readable. If hand-written [most probably] other systems transmit to a form that can be text mined [NaCTeM don't do that]
+
 #### Q: Working with people to go into their understanding: their mind: to learn from them
+
 #### Q: Shannon entropy can give additional signals alongside linguistic signals. Do you do anything similar to that?
   - Not really
   - Douglas Kell: yes you do, [mutual information](https://en.wikipedia.org/wiki/Mutual_information)
