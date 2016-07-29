@@ -21,4 +21,4 @@ Background: [[Concentration City (JG Ballard)]]
     - "Imaginative" without being distracting (including being led astray or dwelling on unproductive subjects)
   - secondly, in the computer vision domain the visual attention to a parsed object:
     - would an extracted document feature then be explored? Would this constitute a compelling sense of the term 'imaginative vertical'?
-    - possibly algorithmic to extracted features, possibly through supervision of a user, VR etc., possibly some augmented reality intermediate
+    - possibly to algorithmically extracted features, or else features possibly highlighted through supervision of a user, VR etc., or possibly some augmented reality intermediate [hence the 'assistive' part]
