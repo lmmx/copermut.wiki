@@ -15,6 +15,7 @@ The analogy goes like:
 - ...<sup>`TODO:clarify`</sup>
 - ...when applied to a knowledge graph its meaning suggests a 'bottom up' approach to search space, by which items (nodes i.e. concepts etc) which are targetted as 'of interest' (i.e. given attention) act similarly to keywords.
   - This concept of items 'expressing a search space' is intuitive from recommendation systems, explained well in this video: <sup>`TODO:get video` (Omnity vimeo, tweeted)</sup>
+  - see: [[Attentional verticals]]
 - the connections of a permutation graph [applied over a knowledge graph, a.k.a. _ontology_] constitute _modifications_ of a _patterning_ applied to concepts (crossings on the matching diagram).
   - the 'modification' is nuanced: <sup>`TODO:clarify`</sup>
   - this metaphor gets deep and tricky, but thankfully there is already an extensive literature using "neural network" as a biological metaphor at the intersection of information theory and neuroscience by which to make it more intuitive and thus more effective as a narrative device (for both personal use and exposition).
