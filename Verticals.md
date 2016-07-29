@@ -5,7 +5,7 @@
 
   ![](https://github.com/lmmx/shots/blob/master/2016/Jul/matrix-stockroom.gif?raw=true) [_via YouTube_](https://youtu.be/T23MA_gTzyk?t=11s)
 
-  - Incidentally: long after _The Matrix_ came out, the stockroom scene was parodied by one of the _MoneySupermarket_ / _Compare The Market_ / _MySupermarket_-genre adverts copying this scene but with virtual groceries, car insurance etc. (may make concept easier to visualise for those who've seen these on TV)
+  - Incidentally: long after _The Matrix_ came out, the stockroom scene was parodied by one of the _MoneySupermarket_ / _Compare The Market_ / _MySupermarket_-genre adverts copying this scene but with virtual groceries, car insurance etc. (may make concept's application to markets easier to visualise for those who've seen these on TV)
 
 ## Definitions
 
@@ -20,7 +20,7 @@
   ![](https://scontent.cdninstagram.com/t51.2885-15/e35/13696596_1827654777454512_30101434_n.jpg?ig_cache_key=MTI5OTMwNzE3OTIyMDU0NTY0NQ%3D%3D.2)
   > `5G Telecom interviewer` "How important is it that we engage with these and other verticals ... ?"
   >
-  > `Dr Toktam` "I think maybe the mistake that we as technologists did previously is to design something, for a given crowd, and then take it to them and say 'now use it'. Why? What we're trying to do now is to codesign the system, together, to understand their needs, to understand their [[language|vertical language]], and to understand what they expect from a system. So, we have a design which satisfies their expectation, and is something which solves existing problems - it doesn't solve the [[imaginative|imaginal verticals]] problems.
+  > `Dr Toktam` "I think maybe the mistake that we as technologists did previously is to design something, for a given crowd, and then take it to them and say 'now use it'. Why? What we're trying to do now is to codesign the system, together, to understand their needs, to understand their [[language|vertical language]], and to understand what they expect from a system. So, we have a design which satisfies their expectation, and is something which solves existing problems - it doesn't solve the [[imaginative|imaginative verticals]] problems.
 
   - To me this has strong links to the discussion of domain understanding (not necessarily supervised learning) at Cafe Sci on Text Mining with Sophia Ananiadou (28th July 2016), _[[Finding the needle in the haystack you didn't even know was there]]_.
 
