@@ -1,4 +1,10 @@
-Background: [[Concentration City (JG Ballard)]], [[Verticals]]
+Background: [[Verticals]]
+
+- To look into, in context of Dr Toktam Mahmoodi's [[technology design note|Verticals#technology-design-notes]], and extended computer vision metaphor <sup>`TODO:investigate`</sup>
+
+## Case study: J G Ballard
+
+Background: [[Concentration City (JG Ballard)]]
 
 > "Chemistry & Industry … was a good place to work because, of course, the office of any scientific magazine is the most wonderful mail drop. It’s the ultimate information crossroads. Most of it went straight into the wastepaper basket, but en route I was filtering it like some sort of sea creature sailing with jaws open through a great sea of delicious plankton. I was filtering all this extraordinary material.”
 
