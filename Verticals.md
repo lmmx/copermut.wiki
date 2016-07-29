@@ -5,6 +5,8 @@
 
   ![](https://github.com/lmmx/shots/blob/master/2016/Jul/matrix-stockroom.gif?raw=true) [_via YouTube_](https://youtu.be/T23MA_gTzyk?t=11s)
 
+  - Incidentally: long after _The Matrix_ came out, the stockroom scene was parodied by one of the _MoneySupermarket_ / _Compare The Market_ / _MySupermarket_-genre adverts copying this scene but with virtual groceries, car insurance etc. (may make concept easier to visualise for those who've seen these on TV)
+
 ## Definitions
 
 1. _A market which meets the needs of a particular industry: for example, a piece of equipment used only by semiconductor manufacturers. opposite of horizontal market._ ([via](http://www.investorwords.com/5242/vertical_market.html))
