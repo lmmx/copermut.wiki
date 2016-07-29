@@ -33,7 +33,7 @@ This approach has a deep and beautiful significance for his work, and in an age 
 - - -
 
 - to develop: '[[Attentional verticals]]'
-  - by analogy, converse (?) : [[Differential privacy]] (or rather, what is the meaning of differential privacy on a knowledge graph permutation graph - private attention? "Inner thought" of an ANN ? (!)
+  - by analogy, converse (?) : [[Differential privacy]] (or rather, continuing with the attentional analogy what is the meaning of differential privacy on a knowledge graph permutation graph - private attention? "Inner thought" of an ANN ? (!)
 
 - - -
 
