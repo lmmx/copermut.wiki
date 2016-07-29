@@ -13,6 +13,8 @@ The analogy goes like:
   1. a population of interest (i.e. multiplicity, or a domain)
   2. specificity (i.e. direction of attention, or a restricted range)
 - ...<sup>`TODO:clarify`</sup>
+- ...when applied to a knowledge graph its meaning suggests a 'bottom up' approach to search space, by which items (nodes i.e. concepts etc) which are targetted as 'of interest' (i.e. given attention) act similarly to keywords.
+  - This concept of items 'expressing a search space' is intuitive from recommendation systems, explained well in this video: <sup>`TODO:get video` (Omnity vimeo, tweeted)</sup>
 - the connections of a permutation graph [applied over a knowledge graph, a.k.a. _ontology_] constitute modifications of a _patterning_ applied to concepts (crossings on the matching diagram).
   - this metaphor gets deep and tricky, but thankfully there is already an extensive literature using "neural network" as a biological metaphor at the intersection of information theory and neuroscience.
 - Crossings on the matching diagram / edges of the permutation graph ∴ have a subtle meaning, which I'm hoping to elucidate, but my initial induction* is that there is an indication within this alteration of concept-structure of a shift in _attention_ of some overarching process, such as one that may be being deliberately carried out within an inference process (e.g. [Hebbian](https://en.wikibooks.org/wiki/Artificial_Neural_Networks/Hebbian_Learning) [ANN](https://en.wikipedia.org/wiki/Artificial_neural_network) procedures, reweighting etc.). <sup>`TODO:clarify`</sup>
