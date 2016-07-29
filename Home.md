@@ -5,6 +5,7 @@ This Wiki is under construction as I flesh out some ideas on mathematics, inform
 Web project forthcoming in the associated GitHub repository.
 
 - - -
-Louis  
+Louis Maddox, University of Manchester
+Bioinformatics and Systems Biology MSc
 Twitter: [@permutans](https://twitter.com/permutans)  
 Blog: [biochemistri.es](http://biochemistri.es)
