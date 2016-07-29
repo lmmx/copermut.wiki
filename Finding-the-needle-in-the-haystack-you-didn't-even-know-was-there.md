@@ -170,4 +170,4 @@
 
 ## Footnotes, deviations and linkbacks
 
-- [[Attentional verticals]], concept written up following the talk relating to direction and dimensions of mental attention, considered as an inference process using terminology of marketing/business management ("[[verticals]]").
+- [[Attentional verticals]], concept written up following the talk relating to direction and dimensions of mental attention, considered as an inference process using terminology from marketing/business management ("[[verticals]]").
