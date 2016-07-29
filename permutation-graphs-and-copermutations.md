@@ -29,6 +29,10 @@ This approach has a deep and beautiful significance for his work, and in an age 
 
 - - -
 
+- to develop: '[[Attentional verticals]]'
+
+- - -
+
 Web project forthcoming.
 
 - - -
