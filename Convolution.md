@@ -4,5 +4,5 @@
 
 ## Applications and Implementations
 
-- [NMT]()
-  - https://github.com/neubig/nmt-tips/blob/master/README.md
+- [[Neural machine translation]] <sup>`TODO:entry`</sup>
+  - Tutorial: [nmt-tips](https://github.com/neubig/nmt-tips/blob/master/README.md)
