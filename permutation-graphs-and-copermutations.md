@@ -12,10 +12,10 @@ The analogy goes like:
 - in business terminology, 'vertical' is shorthand for 'vertical market' and has 2 implications:
   1. a population of interest (i.e. multiplicity, or a domain)
   2. specificity (i.e. direction of attention, or a restricted range)
-- ... (not sure if that's explained well)
-- the lines on a permutation graph [applied over a knowledge graph, a.k.a. _ontology_] constitute modifications of a _patterning_ applied to concepts.
+- ...<sup>`TODO:clarify`</sup>
+- the connections of a permutation graph [applied over a knowledge graph, a.k.a. _ontology_] constitute modifications of a _patterning_ applied to concepts (crossings on the matching diagram).
   - this metaphor gets deep and tricky, but thankfully there is already an extensive literature using "neural network" as a biological metaphor at the intersection of information theory and neuroscience.
-- Crossings ∴ have a subtle meaning, which I'm hoping to elucidate, but my initial induction* is that there is an indication within this alteration of concept-structure of a shift in _attention_ of some overarching process, such as one that may be being deliberately carried out during a machine learning inference process (e.g. within [Hebbian](https://en.wikibooks.org/wiki/Artificial_Neural_Networks/Hebbian_Learning) [ANN](https://en.wikipedia.org/wiki/Artificial_neural_network) procedures, reweighting etc.).
+- Crossings on the matching diagram / edges of the permutation graph ∴ have a subtle meaning, which I'm hoping to elucidate, but my initial induction* is that there is an indication within this alteration of concept-structure of a shift in _attention_ of some overarching process, such as one that may be being deliberately carried out within an inference process (e.g. [Hebbian](https://en.wikibooks.org/wiki/Artificial_Neural_Networks/Hebbian_Learning) [ANN](https://en.wikipedia.org/wiki/Artificial_neural_network) procedures, reweighting etc.). <sup>`TODO:clarify`</sup>
   - see: Wiki - [Hebbian theory](https://en.wikipedia.org/wiki/Hebbian_theory) / Hebb's rule
   - NB: pattern analysis is more often unsupervised cf. classification more oft supervised.
 
