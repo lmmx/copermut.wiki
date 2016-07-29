@@ -18,7 +18,9 @@
 - Note on [an interview](https://youtu.be/6ALmW-JGj70) with Dr Toktam Mahmoodi (KCL Dept. Informatics) ([via](https://www.instagram.com/p/BIIEP7XjjBt/))  
 
   ![](https://scontent.cdninstagram.com/t51.2885-15/e35/13696596_1827654777454512_30101434_n.jpg?ig_cache_key=MTI5OTMwNzE3OTIyMDU0NTY0NQ%3D%3D.2)
-  > [_5G Telecom [TV interview](https://youtu.be/6ALmW-JGj70)_] : "How important is it that we engage with these and other verticals ... ?" "I think maybe the mistake that we as technologists did previously is to design something, for a given crowd, and then take it to them and say 'now use it'. Why? What we're trying to do now is to codesign the system, together, to understand their needs, to understand their [[language|vertical language]], and to understand what they expect from a system. So, we have a design which satisfies their expectation, and is something which solves existing problems - it doesn't solve the [[imaginative|imaginal verticals]] problems.
+  > [_5G Telecom [TV interview](https://youtu.be/6ALmW-JGj70)_] : "How important is it that we engage with these and other verticals ... ?"
+  >
+  > [Toktam] "I think maybe the mistake that we as technologists did previously is to design something, for a given crowd, and then take it to them and say 'now use it'. Why? What we're trying to do now is to codesign the system, together, to understand their needs, to understand their [[language|vertical language]], and to understand what they expect from a system. So, we have a design which satisfies their expectation, and is something which solves existing problems - it doesn't solve the [[imaginative|imaginal verticals]] problems.
 
 - - -
 
