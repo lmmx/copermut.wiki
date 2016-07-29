@@ -2,3 +2,10 @@
   - http://evolution.gs.washington.edu/gs560/2011/#lectures
     - [lecture 8 of Joe Felsenstein's Stat Genomics course](http://evolution.gs.washington.edu/gs560/2011/lecture8.pdf)
   - [on cross-v. + permutation testing](http://stats.stackexchange.com/questions/100688/why-do-the-results-in-cross-validation-changes-whenever-i-shuffle-my-training-da)
+
+- [[Neural machine translation]], from studying: http://phontron.com/ (Graham Neubig's site, Augmented Human Comms Lab at NAIST)
+  - Relates back to [[convolution]], [this tutorial](https://github.com/neubig/nmt-tips/blob/master/README.md)
+
+- - -
+
+(Note that you cannot search Wiki immediately as unindexed :expressionless:)
