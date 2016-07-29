@@ -13,3 +13,12 @@ Background: [[Concentration City (JG Ballard)]]
 > "what happened at C&I codified the tropes Ballard was to return to throughout his career — the scientific, technical and imaginative motifs that shape the very essence of what we’ve come to know and love as ‘Ballardian’."
 
 ![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Jul/ballard-imaginative-content.png)
+
+- Interpretation of Ballard's work: by analogy to the virtually decorative nature of skeuomorphic computing tropes...
+  - see: [[Skeuomorphic computing environment (discussion)]]
+- ...'imaginative verticals' thus suggests a means to 'reimagine' the negotiation of attention:
+  - firstly, as a user [e.g. of a research assistive technology] your attention to each topic being researched.
+    - "Imaginative" without being distracting (including being led astray or dwelling on unproductive subjects)
+  - secondly, in the computer vision domain the visual attention to a parsed object:
+    - would an extracted document feature then be explored? Would this constitute a compelling sense of the term 'imaginative vertical'?
+    - possibly algorithmic to extracted features, possibly through supervision of a user, VR etc., possibly some augmented reality intermediate
