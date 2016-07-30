@@ -7,7 +7,7 @@
   - Relates back to [[convolution]], [this tutorial](https://github.com/neubig/nmt-tips/blob/master/README.md)
 
 - [[Verticals: language notes]]
-  - via [[Verticals#Technology-design-notes]]
+  - via [[Verticals#Technology design notes]]
 
 - - -
 
