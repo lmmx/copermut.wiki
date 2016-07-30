@@ -3,7 +3,7 @@
 - model flow of traffic through concepts on a Wiki to say something semantic? not controversial that pageview = attention (metrics get a bad rap)
   - pageviews tied to user give a path of interest
   - Not trying to market or sell: find imaginative patterns
-- model attentional processes: capture reader's imaginative approach rather than that of the writer (see: tech note on [[attentional verticals]])
+- model attentional processes: capture reader's imaginative approach rather than that of the writer (see: tech note on imaginative [[verticals|https://github.com/lmmx/copermut/wiki/Verticals#technology-design-notes]])
 - capturing learning process isn't exploitative/surveilled, afforded [[differential privacy]]
   - very small pages such that the (dominant) path of users exerts a structuring effect
     - pages linked: semantically, temporally (git wiki), imaginatively (user vectors)
