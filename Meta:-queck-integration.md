@@ -1,0 +1,7 @@
+- see: GH - [lmmx/queck](https://github.com/lmmx/queck)
+- metaphor encapsulation
+  - eggs
+  - flight
+    - main device in [[The Concentration City (J G Ballard)]]
+  - block (organisation/limitation)
+  - action: 'queck' (?)
