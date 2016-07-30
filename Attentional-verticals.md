@@ -16,6 +16,6 @@ Background: initial ideas on [[permutation graphs and copermutations]]
   - Incidentally: long after _The Matrix_ came out, the stockroom scene was parodied by one of the _MoneySupermarket_ / _Compare The Market_ / _MySupermarket_-genre adverts copying this scene but with virtual groceries, car insurance etc. (may make concept's application to markets easier to visualise for those who've seen these on TV)
   ![](https://github.com/lmmx/shots/blob/master/2016/Jul/matrix-stockroom.gif?raw=true) [_via YouTube_](https://youtu.be/T23MA_gTzyk?t=11s)
 
-- the concept of being 'open to nearby agents' accompanying 'niche' in the definition of [[verticals]] can be seen in the 2017 [`<Programming>`](http://2017.programming-conference.org/home) conference's requirements for "Plain language" in technical presentations;
+- the concept of being 'open to nearby agents' in the definition of [[verticals]] (accompanying 'niche/specialised') can be seen in the 2017 [`<Programming>`](http://2017.programming-conference.org/home) conference's requirements for "Plain language" in technical presentations;
 
   > Each paper must be accompanied by a plain-language abstract that presents the key points in the paper in a manner understandable by experienced practitioners and researchers in nearby disciplines.
