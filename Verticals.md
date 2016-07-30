@@ -7,7 +7,6 @@
   ![](http://vignette1.wikia.nocookie.net/matrix/images/4/40/Rescue_of_Morpheus_Guns.png/revision/latest?cb=20130319052753)  
 
   - Incidentally: long after _The Matrix_ came out, the stockroom scene was parodied by one of the _MoneySupermarket_ / _Compare The Market_ / _MySupermarket_-genre adverts copying this scene but with virtual groceries, car insurance etc. (may make concept's application to markets easier to visualise for those who've seen these on TV)
-
   ![](https://github.com/lmmx/shots/blob/master/2016/Jul/matrix-stockroom.gif?raw=true) [_via YouTube_](https://youtu.be/T23MA_gTzyk?t=11s)
 
 ## Definitions
