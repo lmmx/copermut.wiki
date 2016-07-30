@@ -2,6 +2,6 @@
 - metaphor encapsulation
   - eggs
   - flight
-    - main device in [[The Concentration City (J G Ballard)]]
+    - main device in The _[[Concentration City (JG Ballard)]]_
   - block (organisation/limitation)
   - action: 'queck' (?)
