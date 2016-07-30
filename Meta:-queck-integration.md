@@ -2,5 +2,5 @@
 - metaphor encapsulation
   - eggs
   - flight
-    - main device in The _[[Concentration City (JG Ballard)]]_
+    - main device in _[[The Concentration City|Concentration City (JG Ballard)]]_
   - block (organisation/limitation)
