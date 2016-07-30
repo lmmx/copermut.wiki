@@ -1,1 +1,0 @@
-Testing alphabetic ordering with "the"
