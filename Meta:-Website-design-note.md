@@ -12,5 +12,5 @@
   - classify paths rather than aggregate (i.e. using dominant reader path), rearranging the presented path according to some measure of similarity to known path classifications as reader progresses?
     - sim. recommender systems
     - assumes fine level of control that seems unfeasible: _unless_ the procedure itself is on a graph
-      - i.e. web page connections are structured by aforementioned dominant paths of concept graph relationships and ...
+      - i.e. web page connections are structured by aforementioned dominant paths through concept graph relationships and ...
 - what would a graph cut signify in this context? <sup>`TODO:clarify`</sup>
