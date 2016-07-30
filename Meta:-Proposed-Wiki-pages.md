@@ -6,6 +6,9 @@
 - [[Neural machine translation]], from studying: http://phontron.com/ (Graham Neubig's site, Augmented Human Comms Lab at NAIST)
   - Relates back to [[convolution]], [this tutorial](https://github.com/neubig/nmt-tips/blob/master/README.md)
 
+- [[Verticals: language notes]]
+  - via [[Verticals#Technology-design-notes]]
+
 - - -
 
 (Note that you cannot search Wiki immediately as unindexed :expressionless:)
