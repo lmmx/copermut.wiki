@@ -1,7 +1,8 @@
 - Trying to develop a graph database-modelled website
   - ...without outmoded metaphors, see: [[Skeuomorphic computing environment (discussion)]]
 - model flow of traffic through concepts on a Wiki to say something semantic? not controversial that pageview = attention (metrics get a bad rap)
-  - pageviews tied to user give a path of interest. Not trying to market or sell: find imaginative patterns
+  - pageviews tied to user give a path of interest
+  - Not trying to market or sell: find imaginative patterns
 - model attentional processes: capture reader's imaginative approach rather than that of the writer (see: tech note on [[attentional verticals]])
 - capturing learning process isn't exploitative/surveilled using [[differential privacy]]
   - very small pages such that the (dominant) path of users exerts a structuring effect
