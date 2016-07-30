@@ -7,3 +7,4 @@
   - flight
     - main device in _[[The Concentration City|Concentration City (JG Ballard)]]_
   - block (organisation/limitation)
+    - editor integration/viz
