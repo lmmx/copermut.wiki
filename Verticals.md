@@ -7,7 +7,7 @@
 
 1. _A market which meets the needs of a particular industry: for example, a piece of equipment used only by semiconductor manufacturers. opposite of horizontal market._ ([via](http://www.investorwords.com/5242/vertical_market.html))
 
-  - This illustrates the concept's implication of expansion: semiconductors are a highly specialised market, yet their growth comes from success in that niche deepening through enrichment of neighbouring connections (dormant/latent). <sup>`TODO:verify`</sup>
+  - This illustrates the concept's implication of expansion: semiconductors are a highly specialised market, yet their growth comes from success in that niche deepening through enrichment of neighbouring connections (dormant/latent agents). <sup>`TODO:verify`</sup>
 
 ## Technology design notes
 
