@@ -4,4 +4,3 @@
   - flight
     - main device in The _[[Concentration City (JG Ballard)]]_
   - block (organisation/limitation)
-  - action: 'queck' (?)
