@@ -12,5 +12,5 @@
   - classify paths rather than aggregate (i.e. using dominant reader path), rearranging the presented path according to some measure of similarity to known path classifications as reader progresses?
     - similar to recommender systems: key is how you instantiate a new user (_naïve locus_)
     - assumes fine level of control: seems unfeasible: _unless_ procedure itself is on a graph
-      - i.e. web page connections are structured by aforementioned dominant paths through concept graph relationships and overlaid permutation graph is the variable
+      - i.e. web page connections are structured by aforementioned dominant paths through concept graph relationships and overlaid permutation graph variety
 - what would a graph cut signify in this context? <sup>`TODO:clarify`</sup>
