@@ -6,6 +6,7 @@
 - model attentional processes: capture reader's imaginative approach rather than that of the writer (see: tech note on [[attentional verticals]])
 - capturing learning process isn't exploitative/surveilled, afforded [[differential privacy]]
   - very small pages such that the (dominant) path of users exerts a structuring effect
+    - pages linked: semantically (ontology), temporally (git wiki), imaginatively (user vectors)
     - modelled on Pascal's section divisions in the _Pensées_ <sup>`TODO:terminology`</sup>
       - see: description of _liasses_ ('bundles') in [[Permutation graphs and copermutations]]
   - classify paths rather than aggregate (i.e. using dominant reader path), rearranging the presented path according to some measure of similarity to known path classifications as reader progresses?
