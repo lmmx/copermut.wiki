@@ -1,4 +1,4 @@
-- Trying to develop a graph database-modelled website
+- Trying to develop a graph database-modelled website (for scientific research-assistive purposesL
   - ...without outmoded metaphors, see: [[Skeuomorphic computing environment (discussion)]]
 - model flow of traffic through concepts on a Wiki to say something semantic? not controversial that pageview = attention (metrics get a bad rap)
   - pageviews tied to user give a path of interest
