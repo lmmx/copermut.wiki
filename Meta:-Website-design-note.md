@@ -1,5 +1,5 @@
 - Trying to develop a graph modelled website model
-  - ...without relying on tired metaphors, see: [[Skeuomorphic computing environment (discussion)]]
+  - ...without outmoded metaphors, see: [[Skeuomorphic computing environment (discussion)]]
 - model flow of traffic through concepts on a Wiki to say something semantic? not controversial that pageview = attention (metrics get a bad rap)
   - pageviews tied to user give a path of interest. Not trying to market or sell: find imaginative patterns
 - model attentional processes: capture reader's imaginative approach rather than that of the writer (see: tech note on [[attentional verticals]])
