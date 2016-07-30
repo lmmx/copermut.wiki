@@ -15,3 +15,4 @@
       - i.e. web page connections are structured by aforementioned dominant paths through concept graph relationships and overlaid permutation graph variety
 - what would a graph cut signify in this context? <sup>`TODO:clarify`</sup>
   - "low level computer vision problems (_early vision_)" ([via](https://en.m.wikipedia.org/wiki/Graph_cuts_in_computer_vision)) <sup>`TODO:explore`</sup>
+    - see: [[Graph cut approximation]]
