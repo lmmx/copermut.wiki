@@ -4,7 +4,7 @@
 - In this lingo, a horizontal market indicates a broad market [i.e. non-niche], who a niche terminology can incidentally also serve.
 
   - Personally I'm reminded of the stockroom scene in the Matrix, which illustrates this quite nicely, with the products of attention being [within] the filing cabinets - an apt visual metaphor for discussions of document/literature search.
-  ![](http://vignette1.wikia.nocookie.net/matrix/images/4/40/Rescue_of_Morpheus_Guns.png/revision/latest?cb=20130319052753)
+  ![](http://vignette1.wikia.nocookie.net/matrix/images/4/40/Rescue_of_Morpheus_Guns.png/revision/latest?cb=20130319052753)  
 
   ![](https://github.com/lmmx/shots/blob/master/2016/Jul/matrix-stockroom.gif?raw=true) [_via YouTube_](https://youtu.be/T23MA_gTzyk?t=11s)
 
