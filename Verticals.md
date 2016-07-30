@@ -20,12 +20,10 @@
   ![](https://scontent.cdninstagram.com/t51.2885-15/e35/13696596_1827654777454512_30101434_n.jpg?ig_cache_key=MTI5OTMwNzE3OTIyMDU0NTY0NQ%3D%3D.2)
   > `5G Telecom interviewer` "How important is it that we engage with these and other verticals ... ?"
   >
-  > `Dr Toktam` "I think maybe the mistake that we as technologists did previously is to design something, for a given crowd, and then take it to them and say 'now use it'. Why? What we're trying to do now is to codesign the system, together, to understand their needs, to understand their [[language|vertical language]], and to understand what they expect from a system. So, we have a design which satisfies their expectation, and is something which solves existing problems - it doesn't solve the [[imaginative|imaginative verticals]] problems.
+  > `Dr Toktam` "I think maybe the mistake that we as technologists did previously is to design something, for a given crowd, and then take it to them and say 'now use it'. Why? What we're trying to do now is to codesign the system, together, to understand their needs, to understand their [[language|verticals: language notes]], and to understand what they expect from a system. So, we have a design which satisfies their expectation, and is something which solves existing problems - it doesn't solve the [[imaginative|imaginative verticals]] problems.
 
   - To me this has strong links to the discussion of domain understanding (not necessarily supervised learning) at Cafe Sci on Text Mining with Sophia Ananiadou (28th July 2016), _[[Finding the needle in the haystack you didn't even know was there]]_.
 
 - - -
 
 [wfvertical]: http://www.warriorforum.com/main-internet-marketing-discussion-forum/713694-there-any-difference-between-vertical-niche.html "Warrior Forum (11/18/2012) Is there any difference between a vertical and a niche?"
-
-> 
