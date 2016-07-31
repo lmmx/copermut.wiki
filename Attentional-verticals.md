@@ -1,6 +1,6 @@
 Background: initial ideas on [[permutation graphs and copermutations]]
 
-Developments:
+### Developments:
 
 - General 'breadth-first', 'depth-first' heuristics ideas as directions in learning and idea exploration
 
