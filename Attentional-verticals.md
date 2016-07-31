@@ -1,5 +1,15 @@
 Background: initial ideas on [[permutation graphs and copermutations]]
 
+Developments:
+
+- General 'breadth-first', 'depth-first' heuristics ideas as directions in learning and idea exploration
+
+- Recent development to Google TensorFlow API that has been very clarifying as to this dialectic:
+
+  - "ML models with both memorization and generalization with Wide & Deep Learning in TensorFlow": [](https://research.googleblog.com/2016/06/wide-deep-learning-better-together-with.html)  
+
+  ![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Jul/wide-and-deep-learning-tensorflow.png)
+
 ## Directions from computer vision
 
 - Wiki: [guided search model](https://en.wikipedia.org/wiki/Visual_search#Guided_search_model) puts across 'bottom up' approach to search space well
