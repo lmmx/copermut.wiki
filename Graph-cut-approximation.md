@@ -5,7 +5,8 @@ Fascinated that a 2015 computer vision patent on biomed image analysis ([_Denois
 
     > "A combinatoric argument is used to derive a diode-source analog for minimum cost flow problems."
 
+  - Re: "simulating the electrical network using fixed-point linearization" - "[Notes on linearization around fixed points](https://www.ma.utexas.edu/users/uhlen/ode10/linear.txt)" from _U. Texas at Austin_ Maths Dept.
 
-See: [[I. T. Frisch resources]]
+Further: [[I. T. Frisch resources]]
 
 via Wiki: [Graph cuts in computer vision](https://en.wikipedia.org/wiki/Graph_cuts_in_computer_vision)
