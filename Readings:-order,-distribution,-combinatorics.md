@@ -4,6 +4,8 @@
 
 - Balakrishnan (2006) [Advances in distribution theory, order statistics, and inference](http://man-fe.hosted.exlibrisgroup.com/primo_library/libweb/action/display.do?frbrVersion=2&tabs=requestTab&ct=display&fn=search&doc=44MAN_ALMA_DS21157919010001631), Joule library (519.532 BAL)
 
+- Bollig (2006) [Formal models of communicating systems](link.springer.com/book/10.1007%2F3-540-32923-4) (_SpringerLink_)
+
 - Harzheim (2005) [Ordered sets](link.springer.com/book/10.1007%2Fb104891) (_SpringerLink_)
 
 
