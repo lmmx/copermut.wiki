@@ -6,9 +6,11 @@ Developments:
 
 - Recent development to Google TensorFlow API that has been very clarifying as to this dialectic:
 
-  - "ML models with both memorization and generalization with Wide & Deep Learning in TensorFlow": [](https://research.googleblog.com/2016/06/wide-deep-learning-better-together-with.html)  
+  - "[ML models with both memorization and generalization with __Wide and Deep Learning__ in TensorFlow](https://research.googleblog.com/2016/06/wide-deep-learning-better-together-with.html)"  
 
-  ![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Jul/wide-and-deep-learning-tensorflow.png)
+  ![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Jul/wide-and-deep-learning-tensorflow.png) 
+
+  - via _arXiv_: [Cheng &a. (2016). Wide & Deep Learning for Recommender Systems](http://arxiv.org/abs/1606.07792)
 
 ## Directions from computer vision
 
