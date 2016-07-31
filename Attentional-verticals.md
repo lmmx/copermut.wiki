@@ -2,7 +2,7 @@ Background: initial ideas on [[permutation graphs and copermutations]]
 
 ### Developments:
 
-- General 'breadth-first', 'depth-first' heuristics ideas as directions in learning and idea exploration
+- General 'breadth-first', 'depth-first' heuristics as directions in learning/idea exploration
 
 - Recent development to Google TensorFlow API that has been very clarifying as to this dialectic:
 
