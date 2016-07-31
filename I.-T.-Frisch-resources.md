@@ -1,3 +1,5 @@
+<sup>`TODO:expand`</sup>
+
 For background, see source work of 2015 patent on [[graph cut approximation]], work in electronics by I. T. Frisch 
 
 <!--
