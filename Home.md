@@ -4,6 +4,9 @@ This Wiki is under construction as I flesh out some ideas on mathematics, inform
 
 Web project forthcoming at [_permut.co_](http://permut.co)
 
+- For a preview of the project structure, see:
+  - [[Meta: Website design note]]
+  - [[Meta: Website graph implementation]]
 - For explanation of shorthand, see: [[Meta: Abbreviations]]
 
 - - -
