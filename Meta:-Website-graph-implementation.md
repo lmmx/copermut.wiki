@@ -12,3 +12,6 @@
 
 - [[Hypergraph databases]]
   - used for capturing 'meta-intent'
+
+- [[RDF triple stores]]
+  - offline analytics, logical inference
