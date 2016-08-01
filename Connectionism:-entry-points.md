@@ -13,6 +13,8 @@
 
     > Agree on points 3/4. __No more symbolic vs. connectionist distinction.__ Learn symbolic reasoning over continuous representations.
 
+    - Also seen in [Five lessons from AlphaGo's historic victory](https://www.technologyreview.com/s/601072/five-lessons-from-alphagos-historic-victory/), _MIT Technology Review_ (March 18 2016)
+
 - Shubhendu Trivedi (ML, AI, graphs, combinatorics):
 
   - [Tweet](https://twitter.com/_onionesque/status/156276103886024704): "Excellent article on connectionist and "hypercomputation" ideas that Alan Turing had but were forgotten" - [Alan Turing's Forgotten Ideas in Computer Science](http://www.nature.com/scientificamerican/journal/v280/n4/pdf/scientificamerican0499-98.pdf), _Sci Am_ (1999) <sup>`TODO:read`</sup>
@@ -33,4 +35,5 @@
   - "[Connectionism: philosophy meets cognitive and neurosciences](http://www.technology.org/2014/08/21/connectionism-philosophy-meets-cognitive-neurosciences/) - for rumination" <sup>`TODO:read`</sup> 
 
 - "Connectionist temporal modelling" and "connectionist temporal classification"
-  - 31st July 2016: [Connectionist Temporal Modeling for Weakly Supervised Action Labeling](https://arxiv.org/abs/1607.08584) (via: [deeplearning4j tweet](https://twitter.com/deeplearning4j/status/759630101608747008))
+  - 31st July 2016: [Connectionist Temporal Modeling for Weakly Supervised Action Labeling](https://arxiv.org/abs/1607.08584) (via: [deeplearning4j tweet](https://twitter.com/deeplearning4j/status/759630101608747008)) <sup>`TODO:read`</sup>
+  - 
