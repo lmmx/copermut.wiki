@@ -27,7 +27,7 @@ Background: initial ideas on [[permutation graphs and copermutations]]
   > If there’s any structure beyond that, it is merely a tree: Chapters and sub-chapters. That’s it. This might be good for storytelling, but surely not optimal for supporting a non-linear learning path.
 
   - "more or less steep": _[[vertical|verticals]]_
-  - "completely non-linear": _subjective, attention/imagination-directed path on knowledge graph_
+  - "non-linear": _subjective, attention/imagination-directed path on knowledge graph_
 
 ## Directions from computer vision
 
