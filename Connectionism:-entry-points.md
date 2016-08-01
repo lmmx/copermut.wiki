@@ -1,4 +1,4 @@
-> Everything Is Connected
+> _Everything Is Connected_
 
 — Sir David Mackay FRS ([RIP](http://biochemistri.es/in-memoriam-david-mackay-frs))
 
