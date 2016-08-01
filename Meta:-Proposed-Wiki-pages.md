@@ -9,6 +9,9 @@
 - [[Verticals: language notes]]
   - via [[Verticals#technology-design-notes]]
 
+- [[Search in category theory]]
+  - via [[Attentional verticals]]
+
 - - -
 
 (Note that you cannot search Wiki immediately as unindexed :expressionless:)
