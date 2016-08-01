@@ -32,7 +32,7 @@ Background: initial ideas on [[permutation graphs and copermutations]]
 ## Directions from computer vision
 
 - Wiki: [guided search model](https://en.wikipedia.org/wiki/Visual_search#Guided_search_model) puts across 'bottom up' approach to search space well
-- to develop: (iso?)[[morphism|category theory]] representation of this problem statement  (i.e. graphical) <sup>`TODO:develop`</sup>
+- to develop: (iso?)[[morphism|Search in category theory]] representation of this problem statement  (i.e. graphical) <sup>`TODO:develop`</sup>
 
 ## Notes
 
