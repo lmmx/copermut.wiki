@@ -31,3 +31,6 @@
 
 - Patrick Muncaster (AI)
   - "[Connectionism: philosophy meets cognitive and neurosciences](http://www.technology.org/2014/08/21/connectionism-philosophy-meets-cognitive-neurosciences/) - for rumination" <sup>`TODO:read`</sup> 
+
+- "Connectionist temporal modelling" and "connectionist temporal classification"
+  - 31st July 2016: [Connectionist Temporal Modeling for Weakly Supervised Action Labeling](https://arxiv.org/abs/1607.08584) (via: [deeplearning4j tweet](https://twitter.com/deeplearning4j/status/759630101608747008))
