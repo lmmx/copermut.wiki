@@ -4,7 +4,7 @@ This Wiki is under construction as I flesh out some ideas on mathematics, inform
 
 Web project forthcoming in the associated GitHub repository.
 
-- For explanation of abbreviations, see: [[Meta: Abbreviations]]
+- For explanation of shorthand, see: [[Meta: Abbreviations]]
 
 - - -
 Louis Maddox, University of Manchester  
