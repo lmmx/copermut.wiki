@@ -1,6 +1,6 @@
 > #### _Everything Is Connected_
 
-> Not only information theory and machine learning, which are two sides of a single coin; but also communication, data compression, evolution, sex, satellites, discdrives, solitons, thermodynamics - pretty much any topics you care to mention. ITILA is a textbook about information theory whose goals include bringing out these connections, and making information theory and statistics fun.
+> Not only information theory and machine learning, which are two sides of a single coin; but also communication, data compression, evolution, sex, satellites, discdrives, solitons, thermodynamics - pretty much any topics you care to mention.
 
 — Sir David Mackay FRS ([R.I.P.](http://biochemistri.es/in-memoriam-david-mackay-frs))
 
