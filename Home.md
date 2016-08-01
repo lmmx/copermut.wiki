@@ -8,6 +8,7 @@ Web project forthcoming at [_permut.co_](http://permut.co)
   - [[Meta: Website design note]]
   - [[Meta: Website graph implementation]]
 - For explanation of shorthand, see: [[Meta: Abbreviations]]
+- A simple superscript element is used to show work in progress, which look like this: <sup>`TODO:example`</sup>
 
 - - -
 Louis Maddox, University of Manchester  
