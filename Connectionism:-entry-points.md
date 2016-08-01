@@ -4,9 +4,11 @@
 
 — Sir David J. C. Mackay FRS ([R.I.P.](http://biochemistri.es/in-memoriam-david-mackay-frs))
 
-- The first time I saw the word "connectionist" was on [a mailing list](http://mailman.srv.cs.cmu.edu/pipermail/connectionists/1992-October.txt) following the passing of Professor David J. C. Mackay, trying to verify an intuition I'd had about the poetics of the above quote from his blog in regards to his textbook, ITILA (_Information Theory, Inference, and Learning Algorithms_), _"whose goals include bringing out these connections"_. 
+- The first time I saw the word "connectionist" was on [a mailing list](http://mailman.srv.cs.cmu.edu/pipermail/connectionists/1992-October.txt) following the passing of Professor David J. C. Mackay, trying to verify an intuition I'd had about the poetics of the above quote from his blog in regards to his textbook, ITILA (_Information Theory, Inference, and Learning Algorithms_), _"whose goals include bringing out these connections"_.  
+  
+  From the mailing list, around the time of the "spectacular takeover" of the NIPS conference in the 1990s [described here](https://books.google.co.uk/books?id=pjRkCQAAQBAJ&pg=PT161&lpg=PT161&source=bl&f=false#v=onepage&q&f=false):
 
-  - From the mailing list, around the time of the "spectacular takeover" of the NIPS conference in the 1990s [described here](https://books.google.co.uk/books?id=pjRkCQAAQBAJ&pg=PT161&lpg=PT161&source=bl&f=false#v=onepage&q&f=false): Kenneth D Miller and David J C MacKay (1994) [The Role of Constraints in Hebbian Learning](http://www.neurotheory.columbia.edu/Ken/pubs/miller_mackay94.pdf)
+  - Kenneth D Miller and David J C MacKay (1994) [The Role of Constraints in Hebbian Learning](http://www.neurotheory.columbia.edu/Ken/pubs/miller_mackay94.pdf)
 
 - Fernando Pereira (_Google_), [Four connected thoughts on language, deep learning, and memory](https://plus.google.com/+FernandoPereira/posts/PCcctKkSmpj):  
 
