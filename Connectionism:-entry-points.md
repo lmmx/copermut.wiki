@@ -1,3 +1,7 @@
+> Everything Is Connected
+
+— Sir David Mackay FRS ([RIP](http://biochemistri.es/in-memoriam-david-mackay-frs))
+
 - Fernando Pereira (_Google_), [Four connected thoughts on language, deep learning, and memory](https://plus.google.com/+FernandoPereira/posts/PCcctKkSmpj):  
 
   >  1.  I. J. Good wrote a neat, subtle argument that Markov separation between past and future in text requires growing capacity as the corpus grows (in Encyclopaedia of linguistics, information, and control, 1969, which I don't have at hand but never forgot).  
