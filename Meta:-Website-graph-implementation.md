@@ -9,3 +9,5 @@
     - Performance and stability improvements
     - Concurrent object instantiation
   - [video tutorial/intro. for v1.0](https://vimeo.com/93482196)
+
+- [[Hypergraph databases]]
