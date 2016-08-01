@@ -2,7 +2,11 @@
 
 > Not only information theory and machine learning, which are two sides of a single coin; but also communication, data compression, evolution, sex, satellites, discdrives, solitons, thermodynamics - pretty much any topics you care to mention.
 
-— Sir David Mackay FRS ([R.I.P.](http://biochemistri.es/in-memoriam-david-mackay-frs))
+— Sir David J. C. Mackay FRS ([R.I.P.](http://biochemistri.es/in-memoriam-david-mackay-frs))
+
+- The first time I saw the word "connectionist" was on [a mailing list](http://mailman.srv.cs.cmu.edu/pipermail/connectionists/1992-October.txt) following the passing of Professor David J. C. Mackay, trying to verify an intuition I'd had about the poetics of the above quote from his blog in regards to his textbook, ITILA (_Information Theory, Inference, and Learning Algorithms_), "_whose goals include bringing out these connections_". 
+
+  - The Role of Constraints in Hebbian Learning (1994) Kenneth D Miller and David J C MacKay http://www.neurotheory.columbia.edu/Ken/pubs/miller_mackay94.pdf
 
 - Fernando Pereira (_Google_), [Four connected thoughts on language, deep learning, and memory](https://plus.google.com/+FernandoPereira/posts/PCcctKkSmpj):  
 
