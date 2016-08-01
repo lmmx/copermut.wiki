@@ -36,4 +36,5 @@
 
 - "Connectionist temporal modelling" and "connectionist temporal classification"
   - 31st July 2016: [Connectionist Temporal Modeling for Weakly Supervised Action Labeling](https://arxiv.org/abs/1607.08584) (via: [deeplearning4j tweet](https://twitter.com/deeplearning4j/status/759630101608747008)) <sup>`TODO:read`</sup>
-  - 
+  - Google's September 24th 2015 announcement of [Google voice search: faster and more accurate](https://research.googleblog.com/2015/09/google-voice-search-faster-and-more.html) <sup>`TODO:read`</sup> noted using "Connectionist Temporal Classification (CTC)... a special extension of RNNs... more accurate, especially in noisy environments, and blazing fast", citing a 2006 ICML paper [Connectionist Temporal Classification: Labelling Unsegmented
+Sequence Data with Recurrent Neural Networks](ftp://ftp.idsia.ch/pub/juergen/icml2006.pdf) <sup>`TODO:read`</sup>
