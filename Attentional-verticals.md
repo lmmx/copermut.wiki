@@ -12,6 +12,20 @@ Background: initial ideas on [[permutation graphs and copermutations]]
 
   - via _arXiv_: [Cheng &a. (2016). Wide & Deep Learning for Recommender Systems](http://arxiv.org/abs/1606.07792)
 
+- [Neo4j Blog: Your Technical Documentation Should Be a Graph](https://neo4j.com/blog/technical-documentation-graph/)
+
+  > #### The Progress of Insight is Non-Linear  
+  
+  > Whenever we approach unknown territory (in this case complex things like technical software), we typically start by making some first cautious steps, testing something here and there, trying to make sense of what we see and experience. 
+
+  > Depending on our unique personalities, we might continue with trial and error, or eventually consult the manual. I think it’s safe to say that most people read documentation sooner or later and jump between how-tos, practical tips, reference documentation and FAQs. 
+
+  > The progress of insight from exploring new things, either by trial and error or reading the docs, is not foreseeable at all. It’s true that __the learning curve of humans approaching new areas is more or less steep__, but what’s more important is that it’s completely non-linear, at least for most of us.
+
+  > Documentation should just be there to support people when they got stuck, or to lift them onto the next level of wisdom. In contrast, classical technical documentation is linear and oftentimes structured like a print document: A sequence of chapters and sections with a leading index.
+
+  > If there’s any structure beyond that, it is merely a tree: Chapters and sub-chapters. That’s it. This might be good for storytelling, but surely not optimal for supporting a non-linear learning path.
+
 ## Directions from computer vision
 
 - Wiki: [guided search model](https://en.wikipedia.org/wiki/Visual_search#Guided_search_model) puts across 'bottom up' approach to search space well
