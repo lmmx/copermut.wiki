@@ -12,6 +12,9 @@
 - [[Search in category theory]]
   - via [[Attentional verticals]]
 
+- [[Pascal's order]]
+  - via _queck_ :: [Meta: Design: Entry storage](https://github.com/lmmx/queck/wiki/Meta:-Design:-Entry-storage)
+
 - - -
 
 (Note that you cannot search Wiki immediately as unindexed :expressionless:)
