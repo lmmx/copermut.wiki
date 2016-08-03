@@ -46,3 +46,9 @@
   - if 0, you're the fork, if not you're the parent (with the PID)
     - you've been "teleported"
     - parent process kills the child `</3`
+
+> If pid is -1, _sig_ shall send kill to all processes: __kills machine__
+
+- good types <- feed -> good design <- feed -> good error handling
+  - "imagine a circle"
+    - (torus?)
