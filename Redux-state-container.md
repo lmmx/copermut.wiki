@@ -1,4 +1,5 @@
 - Manc JS: [Redux and Typing Deep Dive](http://mancjs.com/#redux-and-typing)
+- [Sam Marshall](https://twitter.com/sjmarshy) 
 
 - Subscribe: by the time you get to the action it's too late to intervene
 - Monkeypatching is bad: not appropriate for a logger, as described in "a whole story" of why middleware is a good idea
