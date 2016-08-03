@@ -15,6 +15,13 @@
 - [[Pascal's order]]
   - via queck :: [Meta: Design: Entry storage](https://github.com/lmmx/queck/wiki/Meta:-Design:-Entry-storage)
 
+- via [[Interconnects]]
+  - [[Perfect Shuffle Permutations]]
+  - [[Exchange Permutation]]
+  - [[Butterfly Permutation]]
+  - [[Shift Permutation]]
+  - [[Identity Permutation]]
+
 - - -
 
 (Note that you cannot search Wiki immediately as unindexed :expressionless:)
