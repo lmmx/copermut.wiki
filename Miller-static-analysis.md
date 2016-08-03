@@ -62,3 +62,9 @@
 - better to die upfront and let programmer investigate cf. meander along in error case
   - (e.g. 'already started' error)
 - services have states
+- Scala: implicit param: says "need to find something of this type"
+  - if can't find it, unproved assertion stops compilation
+  - `// error: cCannot prove that Started =:= Stopped.`
+  - JS would treat as runtime thing, Scala says impossible
+
+- The [[Curry-Howard isomorphism]] (Curry-Howard correspondence) is the direct relationship between __computer programs__ and __mathematical proofs 
