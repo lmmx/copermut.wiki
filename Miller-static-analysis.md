@@ -26,3 +26,13 @@
   - compose big sections
 - in JS "we know what types are intuitively", not statically checked
   - certain behaviours defined in different types and in terms of other types
+
+### Let's go back to the land of types
+
+- gif from [_Italian Spiderman_](https://en.wikipedia.org/wiki/Italian_Spiderman)
+- instructions don't have meaning on their own
+  - in assembly land, there's just stuff and pointers to stuff
+    - pointers to stuff are just stuff
+    - just 1s and 0s, "quite terrifying"
+- more Zen-like, in level of the domain
+  - no type checking in assembly, no unit testing (well... maybe in NASA)
