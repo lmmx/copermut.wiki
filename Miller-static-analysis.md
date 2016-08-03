@@ -52,3 +52,13 @@
 - good types <- feed -> good design <- feed -> good error handling
   - "imagine a circle"
     - (torus?)
+- when you have a really good set of type designs you have to model your problem domain
+  - "really, what entity am I handling, what circumstances is this process running?"
+
+#### Service example
+
+- _i.e._ demon etc.
+- can't stop a stopped service / start a started service
+- better to die upfront and let programmer investigate cf. meander along in error case
+  - (e.g. 'already started' error)
+- services have states
