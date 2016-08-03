@@ -9,4 +9,5 @@
   - block (organisation/limitation)
     - editor integration/viz
   - [reeds](https://github.com/lmmx/reedme)
-    - both the plant ducks live in and tool to make a duck call
+    - fast sedimenting text process
+    - as metaphor, both the plant ducks live in and tool to make a duck call
