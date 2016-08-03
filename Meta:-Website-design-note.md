@@ -26,4 +26,4 @@
 
 > Write what you know, right? But whoever asked you to write the post probably has other user stories in mind too.
 
-— Anna Schneider, [_The engineering blog meta-post_](https://medium.com/@aschn/the-engineering-blog-meta-post-7ffe43aa4060#.x4oxxa1ct)
+🔰  Anna Schneider, [_The engineering blog meta-post_](https://medium.com/@aschn/the-engineering-blog-meta-post-7ffe43aa4060#.x4oxxa1ct)
