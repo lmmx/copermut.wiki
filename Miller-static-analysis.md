@@ -1,7 +1,7 @@
 - _MancJS_, [Wednesday 3rd August 2016](http://mancjs.com/#redux-and-typing)
 
 - Jack Wearden on [Miller](https://github.com/NotBobTheBuilder/miller)
-  - [jackwearden.co.uk](https://www.jackwearden.co.uk/(
+  - [jackwearden.co.uk](https://www.jackwearden.co.uk/)
 
 > Miller is a static analysis tool for JavaScript.
 
@@ -68,3 +68,22 @@
   - JS would treat as runtime thing, Scala says impossible
 
 - The [[Curry-Howard isomorphism]] (Curry-Howard correspondence) is the direct relationship between __computer programs__ and __mathematical proofs 
+
+- Now saying: types model problem domain, can only work with data in ways that are meaningful, not meaningless
+
+- Agda is superset of Haskell
+  - binary tree, sum of tree [i.e. leaves], flip a tree is "put in other order, do same for children"
+  - extreme of "how do we only write code that always works"
+  - weird Unicode script: not a 3 bar `=` sign, not a `<`
+  - __have to use emacs to edit__
+
+1. Define the data at your endpoints
+2. Design around uncertainty _monadically_
+3. Compose larger systems together from smaller, defensively designed ones
+  - e.g. small JS modules saying "I was expecting a user ID here"
+  - makes easier to test, reason about, and clearer expectations
+  - also less unexpected outcomes will happen
+  - projects with stateless-y things, e.g. traditional DOM
+    - all of a sudden, break of 2 seemingly-not-connected elements fail
+    - circumstances rarely obvious
+    - logging everything makes it even harder to see wood from the trees
