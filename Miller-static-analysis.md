@@ -87,3 +87,17 @@
     - all of a sudden, break of 2 seemingly-not-connected elements fail
     - circumstances rarely obvious
     - logging everything makes it even harder to see wood from the trees
+
+#### <strike>Do not</strike> fear the monad
+
+- take something where there's uncertainty about state, take it away (abstract it)
+- some traits of types can be certain, others less so
+  - type of array elements
+  - callback param types  
+  vs.
+  - size of array
+  - when a calback will be called
+  
+- separate implementation behaviour from domain-level meaning
+  - easier to write stuff that won't "trip over own shoelaces"
+  - worse in JS: may just give undef and you never notice
