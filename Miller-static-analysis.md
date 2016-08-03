@@ -1,4 +1,6 @@
 - _MancJS_, [Wednesday 3rd August 2016](http://mancjs.com/#redux-and-typing)
+  - [[Miller static analysis]]
+  - [[Redux state container]]
 
 - Jack Wearden on [Miller](https://github.com/NotBobTheBuilder/miller)
   - [jackwearden.co.uk](https://www.jackwearden.co.uk/)
