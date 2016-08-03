@@ -1,9 +1,8 @@
-- _MancJS_, [Wednesday 3rd August 2016](http://mancjs.com/#redux-and-typing)
-  - [[Miller static analysis]]
-  - [[Redux state container]]
+- Manc JS: [Redux and Typing Deep Dive](http://mancjs.com/#redux-and-typing)
+  - Talk 1: _[[Miller static analysis]]_, [Jack Wearden](https://www.jackwearden.co.uk/)
+  - Talk 2: _[[Redux state container]]_, [Sam Marshall](https://twitter.com/sjmarshy)
 
 - Jack Wearden on [Miller](https://github.com/NotBobTheBuilder/miller)
-  - [jackwearden.co.uk](https://www.jackwearden.co.uk/)
 
 > Miller is a static analysis tool for JavaScript.
 
