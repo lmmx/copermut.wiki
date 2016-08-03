@@ -1,5 +1,6 @@
 - Manc JS: [Redux and Typing Deep Dive](http://mancjs.com/#redux-and-typing)
-- [Sam Marshall](https://twitter.com/sjmarshy) 
+  - Talk 1: _[[Miller static analysis]]_, [Jack Wearden](https://www.jackwearden.co.uk/)
+  - Talk 2: _[[Redux state container]]_, [Sam Marshall](https://twitter.com/sjmarshy)
 
 - Subscribe: by the time you get to the action it's too late to intervene
 - Monkeypatching is bad: not appropriate for a logger, as described in "a whole story" of why middleware is a good idea
