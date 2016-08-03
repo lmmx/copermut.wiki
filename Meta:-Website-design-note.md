@@ -17,3 +17,13 @@
 - what would a graph cut signify in this context? <sup>`TODO:clarify`</sup>
   - "low level computer vision problems (_early vision_)" ([via](https://en.wikipedia.org/wiki/Graph_cuts_in_computer_vision)) <sup>`TODO:explore`</sup>
     - see: [[Graph cut approximation]]
+
+- - -
+
+> If you simply do a brain dump of your process behind the project, you’ll do a pretty good job of satisfying one user story:
+
+> Other developers who are googling around because they’re trying something similar will get a head start on solving the problems we’ve solved.
+
+> Write what you know, right? But whoever asked you to write the post probably has other user stories in mind too.
+
+— Anna Schneider, [_The engineering blog meta-post_](https://medium.com/@aschn/the-engineering-blog-meta-post-7ffe43aa4060#.x4oxxa1ct)
