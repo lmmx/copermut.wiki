@@ -36,3 +36,13 @@
     - just 1s and 0s, "quite terrifying"
 - more Zen-like, in level of the domain
   - no type checking in assembly, no unit testing (well... maybe in NASA)
+- __order of instructions in assembly doesn't matter__ (!)
+
+- "type checkers reject incorrect programs"
+  - incorrect "at the plumbing level"
+    - no domain meaning: 
+
+- fork in C works by giving process ID to call
+  - if 0, you're the fork, if not you're the parent (with the PID)
+    - you've been "teleported"
+    - parent process kills the child `</3`
