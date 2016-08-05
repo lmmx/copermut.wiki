@@ -12,3 +12,6 @@
 
 - The protein folding transition state is an instantaneous microstate [see 2.2 of Marhev 09]
   - when drafts are lost from offline storage in the event of a memory error, it reminds me of Pascal's Wager.
+  - if something is known then it can be stated in a given space and time
+    - as biography of Pascal concludes (_spoiler alert_)  
+    > "The one thing that no one can mistake is that he made his unalterable choice, paid his price, won his reward."
