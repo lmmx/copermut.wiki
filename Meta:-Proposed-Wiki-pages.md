@@ -24,6 +24,11 @@
 
 - ! [List of permutation topics](https://en.wikipedia.org/wiki/List_of_permutation_topics) !
 
+## Unsure if already exist in Wiki
+
+- On the algorithm-data structure morphism discussed at MatBio2016 conference
+  - via [[Memory:latency isomorphism]]
+
 - - -
 
 (Note that you cannot search Wiki immediately as unindexed :expressionless:)
