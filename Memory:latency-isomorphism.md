@@ -19,3 +19,7 @@
 
 - The problem with Linux is, it pulls back the curtain, and reveals that information annotation is not so much an action as a property of the data which we waste our efforts in hand-holding.
   - If something can be known, it can be formatted as such
+
+- Continuation of this train of thought leads to a separate concept, of spaces not networks, and of a semi-permeable interface of [intrinsically] incomplete [mutual?] information
+  - spaces provide/impart structure (niches & [[verticals]], algorithm|data structure morphism discussed at #MatBio2016 conference) <sup>`TODO:find notes`</sup>
+    - NB: unsure if note on this are online yet? Git Wiki is unindexed, tag as possibly in existence
