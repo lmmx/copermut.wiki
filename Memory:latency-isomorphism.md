@@ -37,7 +37,7 @@
     - NB these are known as [[progressive web apps]]
       - see: Google Spaces, [Assemblages](https://spaces.google.com/space/7481281592871412467)
         - first pair of items:
-          1. [First headless and chromeless browsers, recently physical web, & next: headless web](https://paul.kinlan.me/the-headless-web/)
+          1. First headless and chromeless browsers, recently physical web, & next: headless web, [The Headless Web - Tales of a Developer Advocate](https://paul.kinlan.me/the-headless-web/)
           2. [NYLUG Presents: Luke Wagner -on- WebAssembly: A New Compiler Target For The Web](https://www.youtube.com/watch?v=RByPdCN1RQ4)
 
 - - -
