@@ -29,6 +29,8 @@
 - On the algorithm-data structure morphism discussed at MatBio2016 conference
   - via [[Memory:latency isomorphism]]
 
+- [[Progressive web apps]] and [[service worker]], via [[Memory:latency isomorphism]]
+
 - - -
 
 (Note that you cannot search Wiki immediately as unindexed :expressionless:)
