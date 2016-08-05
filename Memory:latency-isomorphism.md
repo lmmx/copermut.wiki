@@ -3,7 +3,7 @@
 - There's an isomorphism that I thought I could see when studying network [[interconnects]] (/[[permutation interconnects]]), not a "metaphor" so much as something with information theoretic basis.
   - See: [[Liouville's theorem]]
 
-- meeting today clarified some thoughts that lead to [[Liouville's theorem]], on information theoretic microstates ("the microcanonical ensemble" of _instantaneous_ microstate), Linux general mutability, out-of-memory/latency isomorphism
+- meeting today with my research advisor clarified some thoughts that lead [_post-hoc_] to [[Liouville's theorem]], on information theoretic microstates ("the microcanonical ensemble" of _instantaneous_ microstate), Linux general mutability, out-of-memory/latency isomorphism
 
 - Twitter is oddly like talking out loud to yourself sometimes: earlier today I tweeted that "I'd never received a satisfactory answer" to my question on _Chemistry StackExchange_, [How can a protein folding transition state have zero lifetime](http://chemistry.stackexchange.com/questions/16792/how-can-a-protein-folding-transition-state-have-zero-lifetime)
   - the answer appeared later today in the book I came across via [total, ridiculously chance encounter] on Quora:
@@ -19,6 +19,8 @@
 
 - The problem with Linux is, it pulls back the curtain, and reveals that information annotation is not so much an action as a property of the data which we waste our efforts in hand-holding.
   - If something can be known, it can be formatted as such
+  - 'reactive programming or bust' style of approach, '_The Reasoned Schemer_'
+    - see: logical code examples from _The Reasoned Schemer_, [pkrumins/the-reasoned-schemer](https://github.com/pkrumins/the-reasoned-schemer)
 
 - Continuation of this train of thought leads to a separate concept, of spaces not networks, and of a semi-permeable interface of [intrinsically] incomplete [mutual?] information
   - spaces provide/impart structure (niches & [[verticals]], algorithm|data structure morphism discussed at #MatBio2016 conference) <sup>`TODO:find notes`</sup>
