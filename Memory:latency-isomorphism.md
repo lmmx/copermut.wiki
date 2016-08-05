@@ -28,3 +28,9 @@
 
 - see: (cont.) [[Usufructuary spaces]]
   - Need to decide what form of morphism and/or set relation this represents <sup>`TODO:categorise`</sup>
+
+## Examples
+
+- An example of memory-latency isomorphism can be seen in browser caching of Git Wiki entries
+  - if you type `[[an example page]]` then click through in a new tab, leave some content then use the browser back/forward functions the state of the unsaved draft will remain.
+  - this seems trivial, and perhaps something thought up flippantly, but _ServiceWorkers_ will bring this behaviour to entire websites: facilitating their preferential protection from cache clears on systems in a way that will begin to blur the boundaries of transient sites and persistent apps (indeed some local apps serve little more than a chromeless web interface).
