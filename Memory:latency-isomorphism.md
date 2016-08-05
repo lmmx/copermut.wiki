@@ -33,4 +33,14 @@
 
 - An example of memory-latency isomorphism can be seen in browser caching of Git Wiki entries
   - if you type `[[an example page]]` then click through in a new tab, leave some content then use the browser back/forward functions the state of the unsaved draft will remain.
-  - this seems trivial, and perhaps something thought up flippantly, but _ServiceWorkers_ will bring this behaviour to entire websites: facilitating their preferential protection from cache clears on systems in a way that will begin to blur the boundaries of transient sites and persistent apps (indeed some local apps serve little more than a chromeless web interface).
+  - this seems trivial, and perhaps something thought up flippantly, but _[[Service workers|service worker]]_ will bring this behaviour to entire websites: facilitating their preferential protection from cache clearance on systems in a way that will begin to blur the boundaries of transient sites and persistent apps (indeed some local apps serve little more than a chromeless web interface).
+    - NB these are known as [[progressive web apps]]
+      - see: Google Spaces, [Assemblages](https://spaces.google.com/space/7481281592871412467)
+        - first pair of items:
+          1. [First headless and chromeless browsers, recently physical web, & next: headless web](https://paul.kinlan.me/the-headless-web/)
+          2. [NYLUG Presents: Luke Wagner -on- WebAssembly: A New Compiler Target For The Web](https://www.youtube.com/watch?v=RByPdCN1RQ4)
+
+- - -
+
+- Structuring knowledge is essential, in fact without it new information is a progressive pollutant.
+  - 
