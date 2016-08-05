@@ -1,4 +1,4 @@
-- at _MancJS_ meetup this week, discussed with Slice (lead dev at _Retrofuzz_) how, half-intentionally [as thought experiment] I'm observing out-of-memory errors and finding effects equivalent to network latency.
+- at _MancJS_ meetup this week, discussed with [Slice](https://twitter.com/slice_beans) (lead dev at _Retrofuzz_) how, half-intentionally [as thought experiment] I'm observing out-of-memory errors and finding effects equivalent to network latency.
   - _i.e._ "negative design patterns" (?) that give pause to consider edge cases usually only encountered due to network latency [given cloud storage], but actually arise from _local_ out-of-memory when avoiding cloud services
 - There's an isomorphism that I thought I could see when studying network [[interconnects]] (/[[permutation interconnects]]), not a "metaphor" so much as something with information theoretic basis.
   - See: [[Liouville's theorem]]
@@ -16,3 +16,6 @@
     - as biography of Pascal concludes (_spoiler alert_)  
 
     > "The one thing that no one can mistake is that he made his unalterable choice, paid his price, won his reward."
+
+- The problem with Linux is, it pulls back the curtain, and reveals that information annotation is not so much an action as a property of the data which we waste our efforts in hand-holding.
+  - If something can be known, it can be formatted as such
