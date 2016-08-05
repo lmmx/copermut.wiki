@@ -43,4 +43,4 @@
 - - -
 
 - Structuring knowledge is essential, in fact without it new information is a progressive pollutant.
-  - 
+  - expanded on in [[consolidation]]
