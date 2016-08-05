@@ -22,6 +22,8 @@
   - [[Shift Permutation]]
   - [[Identity Permutation]]
 
+- ! [List of permutation topics](https://en.wikipedia.org/wiki/List_of_permutation_topics) !
+
 - - -
 
 (Note that you cannot search Wiki immediately as unindexed :expressionless:)
