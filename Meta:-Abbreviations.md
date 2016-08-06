@@ -5,4 +5,5 @@
 |sim.| similar to | commonly used in writing |
 
 Also: in markdown note to self use two `_` for bold vs two `*` for emphasis
-  - the same with italics, just use _ as it's neater but *when making an `<em>` tag
+  - the same with italics, just use `_` as it's neater but `*` when making an `<em>` tag
+  - also only ever use `-` for bullet point lists
