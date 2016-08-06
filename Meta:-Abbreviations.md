@@ -3,3 +3,5 @@
 |&a.|_et alia_|after the standard usage of `&c.` for _et cetera_|
 |&c.|_et cetera_|see Wiki: [&c.](https://en.wiktionary.org/wiki/%26c.)|
 |sim.| similar to | commonly used in writing |
+
+Also: in markdown note to self use two `_` for bold vs two `*` for emphasis (not the same with italics, just use _ as it's neater)
