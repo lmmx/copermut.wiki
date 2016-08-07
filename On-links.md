@@ -11,3 +11,11 @@ Thought proceeds through [[attentional verticals]] (or choose your own metaphor)
 - "time travel" back through search space to past events - such as Facebook _social graph_ search highlight this temporal facet of web existence and thought
   - for example, searching for _[khronos vulkan](https://www.facebook.com/search/top/?q=khronos%20vulkan)_ brings up the thread of its history to date (history and evolution).
   - It's not possible to represent this in a "link" in a way that will persist: Facebook search on the same link in a few months time will be reordered for example. This is not the only example but it is indicative of the points made above.
+
+- - -
+
+The point of the above is to question what would it mean to "link" to a thread of thought (as above, to condense a dozen or so pieces on the history of a successor to _OpenGL_ would be)
+
+- computer vision may be the key
+  - can web browsers do CV?
+- previous experience in developing a browser automation extension may assist (but accessing page content has been made deliberately awkward)
