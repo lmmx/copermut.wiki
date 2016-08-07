@@ -1,6 +1,7 @@
-![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Aug/neo4j-graph-lock-manager-schematic.png)
+Background: [[On links]]
 
-via: [[On links]]
+
+![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Aug/neo4j-graph-lock-manager-schematic.png)
 
 ## Thought experiment: freeze frame
 
