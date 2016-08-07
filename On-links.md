@@ -28,5 +28,6 @@ The point of the above is to question what would it mean to "link" to a thread o
   - this idea doesn't just refer to data structure though, but thought structure (i.e. one's conception of potentiality of thought)
     - _structured_ relations provide set _ontology_
       - once visualised as such, control structures can be seen, not just "links": anticipation of feedback loops, temporal structures etc (flow, history, and evolution; motifs, patterns, the very means of biological development and organisation)
+      - this cannot be shared in the same way an entry point to a system of thought: what is shared is an object/domain of thought. _Properly_ befitting the title of a "link"
 - previous experience in developing a browser automation extension may assist (but accessing page content has been made deliberately awkward)
 
