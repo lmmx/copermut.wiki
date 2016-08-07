@@ -4,7 +4,7 @@
 
 - ...trying to use these web services as fully functional repositories for thought (such as to store a train of thought to switch to another without losing detail in the process) highlights exactly the opposite to be the case.
 
-Thought proceeds through [[attentional verticals]] (or choose your own metaphor) wherein many possible-links ("maybe-clicked", "maybe-passed over" but no less a part of the space as such) interweave with social connections (as well as other transient (growing, temporary, unstable etc.) elements)
+Thought proceeds through [[attentional verticals]] (or choose your own metaphor) wherein many possible-links ("maybe-clicked", "maybe-passed over" but no less a part of the space as such) interweave with social connections, as well as other transient (growing, temporary, unstable etc.) elements.
 
 - "time travel" back through search space to past events - such as Facebook _social graph_ search highlight this temporal facet of web existence and thought
   - for example, searching for _[khronos vulkan](https://www.facebook.com/search/top/?q=khronos%20vulkan)_ brings up the thread of its history to date (history and evolution).
