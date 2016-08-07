@@ -19,7 +19,8 @@ The point of the above is to question what would it mean to "link" to a thread o
 - computer vision may be the key
   - can web browsers do CV?
   - "minds locked together"
-    - [Graph Databases for Beginners: Native vs. Non-Native Graph Technology](https://getpocket.com/a/read/1353879987) ([original](https://neo4j.com/blog/native-vs-non-native-graph-technology/))
+    - see: discussion of _lock managers_ in [Graph Databases for Beginners: Native vs. Non-Native Graph Technology](https://getpocket.com/a/read/1353879987) ([original](https://neo4j.com/blog/native-vs-non-native-graph-technology/))  
+      ![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Aug/neo4j-graph-lock-manager-schematic.png)
   - ...browser-eye burn: latency of always waiting for pages to load leaves the screen whited out and must surely hurt your eyes in the long term as noted with the likes of _[f.lux](http://stereopsis.com/flux/)_, the optical concept of _bloom_ would [_lever_](https://github.com/lmmx/carets)age this (under 'computer vision' metaphor, _bloom_ can be seen through both information theoretic and optical concept)
 - previous experience in developing a browser automation extension may assist (but accessing page content has been made deliberately awkward)
 
