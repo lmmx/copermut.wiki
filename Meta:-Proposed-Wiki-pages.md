@@ -31,6 +31,13 @@
 
 - [[Progressive web apps]] and [[service worker]], via [[Memory:latency isomorphism]]
 
+## Structuring request
+
+- [[Gloss (optics)]]
+  - in grammatical relation to [[gloss]] (where is that note?) <sup>`TODO:locate`</sup>
+  - How to structure this relation? <sup>`TODO:decide`</sup>
+    - via [Twitter](https://twitter.com/maxkreminski/status/756603281019920384): [Notes on notation and thought](https://github.com/hypotext/notation)
+
 - - -
 
 (Note that you cannot search Wiki immediately as unindexed :expressionless:)
