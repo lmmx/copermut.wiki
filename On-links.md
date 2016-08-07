@@ -1,4 +1,6 @@
 - It feels dissonant calling things "saved links" when they're saved without any contextual information to represent an edge
+  - if all that's "stored" is a link, not only may it change, it's in a sense almost inevitable that it will (no man is an island, nor are web pages or their content)
+
 - Twitter seems particularly egregious: decidedly linear, encourages thinking as such
   - i.e. : if you can only share individual pages, and can only therefore visit individual pages, you come to think the web exists as such
 
