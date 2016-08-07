@@ -1,3 +1,5 @@
+`TODO:read` Fantastic book, available for free [here](http://natureofcode.com/)
+
 ## 1
 
 ## 2
