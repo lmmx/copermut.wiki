@@ -24,5 +24,6 @@ The point of the above is to question what would it mean to "link" to a thread o
 ![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Aug/neo4j-graph-lock-manager-schematic.png)
 
   - ...browser-eye burn: latency of always waiting for pages to load leaves the screen whited out and must surely hurt your eyes in the long term as noted with the likes of _[f.lux](http://stereopsis.com/flux/)_, the optical concept of _bloom_ would [_lever_](https://github.com/lmmx/carets)age this (under 'computer vision' metaphor, _bloom_ can be seen through both information theoretic and optical concept)
+  - pulling in pages through microindexing of nodes and their connections would allow elevator-shaft like _[[verticals]]_ descending through a __set__ of items without latency, without wasting life in the 'lift between floors', wasting your retinas. But noone says anything because it seems like we have "links". We don't, we have tabulations at best.
 - previous experience in developing a browser automation extension may assist (but accessing page content has been made deliberately awkward)
 
