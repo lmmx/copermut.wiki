@@ -3,12 +3,12 @@ A trinity I'm using:
 ### Lever: [carets](https://github.com/lmmx/carets)
 - after Isaac Asimov, _Skewered!_ (1974)
 
-### Analogy: [NAlogical](https://github.com/lmmx/NAlogical)
-- As a channel, addressed [vocative], appears as "@nalogical", a proverb in itself on how semantics may appear only in communication.
-
-### [metaphorism](https://github.com/lmmx/metaphorism)
+### Aphorism: [metaphorism](https://github.com/lmmx/metaphorism)
 - Originated in looking for puns on 'metaphor', producing another - 'metaphorest' - which has a more functional meaning when extrapolated to the [real, statistical] concept of 'random forest'
   - _Everyone_ at the algorithms conference I attended recently was really into puns, it did not go unnoticed...
+
+### Analogy: [NAlogical](https://github.com/lmmx/NAlogical)
+- As a channel, addressed [vocative], appears as "@nalogical", a proverb in itself on how semantics may appear only in communication.
 
 - - -
 
