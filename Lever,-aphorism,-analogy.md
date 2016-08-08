@@ -16,7 +16,7 @@ A trinity I'm using:
 
 - model, view controller
 - order, reason, 
-  - via [_The Epistemology of Pascal's Wager](http://www.thirdmill.org/newfiles/joe_esala/pt.joe_esala.wager.html)
+  - via [_The Epistemology of Pascal's Wager_](http://www.thirdmill.org/newfiles/joe_esala/pt.joe_esala.wager.html)
 
 A "_leitmotif_" to his defence from defensive atheists:
 
