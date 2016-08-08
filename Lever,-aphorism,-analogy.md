@@ -14,8 +14,8 @@ A trinity I'm using:
 
 #### Trinities:
 
-- MVC: model, view controller
-- Pascal's 3 orders: of flesh [sense], mind, and hand
+- MVC: model, view, controller
+- Pascal's 3 orders: of flesh [sense], mind [reason], and hand [charity] (MVC again)
   - via [_The Epistemology of Pascal's Wager_](http://www.thirdmill.org/newfiles/joe_esala/pt.joe_esala.wager.html)
 
 A "_leitmotif_" to his defence from defensive atheists:
