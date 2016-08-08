@@ -14,11 +14,13 @@ A trinity I'm using:
 
 #### Trinities:
 
+Both applicable [in the same order] to the above:
+
 - MVC: model, view, controller
 - Pascal's 3 orders: of flesh [sense], mind [reason], and hand [charity] (MVC again)
   - via [_The Epistemology of Pascal's Wager_](http://www.thirdmill.org/newfiles/joe_esala/pt.joe_esala.wager.html)
 
-A "_leitmotif_" to his defence from defensive atheists:
+  ... A "_leitmotif_" to his defence from defensive atheists:
 
 ![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Aug/baird-1975-pascal-crit.png)
 
