@@ -1,4 +1,4 @@
-A trinity I'm using (as in a _design pattern_):
+A trinity I'm using (as in a design/architectural _pattern_):
 
 ### Lever: [carets](https://github.com/lmmx/carets)
 - after Isaac Asimov, _Skewered!_ (1974)
@@ -16,7 +16,7 @@ A trinity I'm using (as in a _design pattern_):
 
 Both applicable [in the same order] to the above:
 
-- MVC: model, view, controller
+- [MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller): model, view, controller
 - Pascal's 3 orders: of flesh [sense], mind [reason], and hand [charity] (MVC again)
   - via [_The Epistemology of Pascal's Wager_](http://www.thirdmill.org/newfiles/joe_esala/pt.joe_esala.wager.html)
 
