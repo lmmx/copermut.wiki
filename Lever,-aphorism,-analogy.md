@@ -1,4 +1,4 @@
-A trinity I'm using:
+A trinity I'm using (as in a _design pattern_):
 
 ### Lever: [carets](https://github.com/lmmx/carets)
 - after Isaac Asimov, _Skewered!_ (1974)
