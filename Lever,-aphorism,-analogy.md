@@ -16,7 +16,7 @@ A trinity I'm using (as in a design/architectural _pattern_):
 
 Both applicable [in the same order] to the above:
 
-- [MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller): model, view, controller
+- [M-V-C](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller): Model–View–Controller
 - Pascal's 3 orders: of flesh [sense], mind [reason], and hand [charity] (MVC again)
   - via [_The Epistemology of Pascal's Wager_](http://www.thirdmill.org/newfiles/joe_esala/pt.joe_esala.wager.html)
 
