@@ -11,3 +11,11 @@ At base, such systems are the only buffer against transience[[ﾌ]]interception
 - [Google voice search: faster and more accurate](https://research.googleblog.com/2015/09/google-voice-search-faster-and-more.html)
   
   > Back in 2012, [we announced](http://googleresearch.blogspot.com/2012/08/speech-recognition-and-deep-learning.html) that Google voice search had taken a new turn by adopting Deep Neural Networks (DNNs) as the core technology used to model the sounds of a language. These replaced the 30-year old standard in the industry: the Gaussian Mixture Model (GMM). DNNs were better able to assess which sound a user is producing at every instant in time, and with this they delivered greatly increased speech recognition accuracy.
+
+- _extra_ as in _extra_-terrestrial  
+  flow: _groundwater_, water table  
+  (source and sink)  
+
+- so many levels to these dynamics:
+  > Geom "portrait" of phase space attractors: spiral sink implies damped oscillator 
+    - Return to this paper to try and purge some idea of projection that is beginning to obstruct my view
