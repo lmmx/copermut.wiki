@@ -26,3 +26,6 @@ At base, such systems are the only buffer against transience[[ﾌ]]interception
     ![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Aug/verd-2016-damped-oscillator-imposes-temporal-order-on-posterior-gap-gnxpr-dros.jpg)
 
      > long-germband insects, such as the fruit fly _Drosophila melanogaster_, determine all segments simultaneously through a hierarchical cascade of gene regulation... an emergent property of a robust damped oscillator mechanism.
+
+     - NB my final year undergraduate disseration was on ultradian oscillations of the former type
+       - see blog posts tagged "[biological oscillations](http://biochemistri.es/tagged/biological-oscillations)" to read more
