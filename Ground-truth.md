@@ -22,3 +22,5 @@ At base, such systems are the only buffer against transience[[ﾌ]]interception
 
   - doi-url http://dx.doi.org/10.1101/068072  
     - Return to this paper to try and purge some idea of projection that is beginning to obstruct my view
+  - via https://twitter.com/biochemistries/status/762212582036017152
+    ![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Aug/verd-2016-damped-oscillator-imposes-temporal-order-on-posterior-gap-gnxpr-dros.jpg)
