@@ -31,6 +31,9 @@
 
 - [[Progressive web apps]] and [[service worker]], via [[Memory:latency isomorphism]]
 
+- [[On buffers]]
+  - unmarked, but via _[[Ground truth]]_
+
 ## Structuring request
 
 - [[Gloss (optics)]]
