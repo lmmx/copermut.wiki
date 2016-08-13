@@ -5,6 +5,7 @@
 
 - spaces are channels
 - channels trammel
+  - <sup>`TODO:define:trammel`</sup>
 
 > transience - interception
 
