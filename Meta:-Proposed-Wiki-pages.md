@@ -24,15 +24,17 @@
 
 - ! [List of permutation topics](https://en.wikipedia.org/wiki/List_of_permutation_topics) !
 
+## Exist but unopened
+
+- [[On buffers]]
+  - unmarked, but via _[[Ground truth]]_
+
 ## Unsure if already exist in Wiki
 
 - On the algorithm-data structure morphism discussed at MatBio2016 conference
   - via [[Memory:latency isomorphism]]
 
 - [[Progressive web apps]] and [[service worker]], via [[Memory:latency isomorphism]]
-
-- [[On buffers]]
-  - unmarked, but via _[[Ground truth]]_
 
 ## Structuring request
 
