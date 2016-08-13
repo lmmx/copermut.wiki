@@ -10,3 +10,4 @@
 
 - space trammels as much as it is explored
 - information is what flows, and can thus be earthed
+  - see [[ground truth]]
