@@ -35,6 +35,7 @@ At base, such systems are the only buffer against transience[[ﾌ]]interception
 Twitter feels claustrophobic lately, like I need space to develop thoughts/lens other than "educational" projections
 
 - spin systems have a ground state
+- a space in which to permute without being transfixed would be most productive
 
 ## Resource/s
 
