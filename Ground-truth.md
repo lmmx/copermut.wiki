@@ -4,7 +4,7 @@ Discussion of "grounding", and "[earthing systems](https://en.wikipedia.org/wiki
 
 — via Wiki: [_Earthing system_](https://en.wikipedia.org/wiki/Earthing_system)
 
-At base, such systems are the only buffer against transience|interception
+At base, such systems are the only buffer against transienceﾌinterception
 
 ## Discussions
 
