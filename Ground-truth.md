@@ -16,6 +16,9 @@ At base, such systems are the only buffer against transience[[ﾌ]]interception
   flow: _groundwater_, water table  
   (source and sink)  
 
-- so many levels to these dynamics:
+- so many levels to these dynamics:  
+
   > Geom "portrait" of phase space attractors: spiral sink implies damped oscillator 
+
+  - doi-url http://dx.doi.org/10.1101/068072  
     - Return to this paper to try and purge some idea of projection that is beginning to obstruct my view
