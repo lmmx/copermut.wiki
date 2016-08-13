@@ -24,3 +24,5 @@ At base, such systems are the only buffer against transience[[ﾌ]]interception
     - Return to this paper to try and purge some idea of projection that is beginning to obstruct my view
   - via https://twitter.com/biochemistries/status/762212582036017152
     ![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Aug/verd-2016-damped-oscillator-imposes-temporal-order-on-posterior-gap-gnxpr-dros.jpg)
+
+     > ...determine all segments simultaneously through a hierarchical cascade of gene regulation... an emergent property of a robust damped oscillator mechanism.
