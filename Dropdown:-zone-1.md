@@ -8,4 +8,4 @@ struct {
 }
 ```
 
-...consolidate, zone generational point via [carets](https://github.com/lmmx/carets)
+...consolidate, zone generational point via [carets](https://github.com/lmmx/carets)...
