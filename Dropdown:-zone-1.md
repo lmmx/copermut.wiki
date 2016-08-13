@@ -4,7 +4,7 @@
 struct {
 - lever, aphorism, analogy
 - model, view, controller
-- sense, reason, hand(?)
+- sense, reason, hand(charity?)
 }
 ```
 
