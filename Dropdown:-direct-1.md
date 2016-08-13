@@ -1,5 +1,5 @@
 - Been said before, but worth repeating...
-  - see [[Thue]]
+  - see [[Thue]] (worked on repetition and developed many compelling combinatorics tasks which are recently being taken up in [combinatorics of words](https://en.wikipedia.org/wiki/Combinatorics_on_words))
 
   ...on flow:
 
