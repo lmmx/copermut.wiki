@@ -29,3 +29,13 @@ At base, such systems are the only buffer against transience[[ﾌ]]interception
 
      - NB my final year undergraduate disseration was on ultradian oscillations of the former type
        - see blog posts tagged "[biological oscillations](http://biochemistri.es/tagged/biological-oscillations)" to read more
+
+## Note on spin systems
+
+Twitter feels claustrophobic lately, like I need space to develop thoughts/lens other than "educational" projections
+
+- spin systems have a ground state
+
+## Resource/s
+
+- Finding the intersection of two segments https://flupe.github.io/blog/2016/07/29/intersection-of-two-segments/
