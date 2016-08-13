@@ -2,7 +2,7 @@
 - Thue: compare but `struct` orally
 ```
 struct {
-- lever, aphorism, analogy
+- [[lever, aphorism, analogy]]
 - model, view, controller
 - sense, reason, hand(charity?)
 }
