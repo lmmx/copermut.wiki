@@ -8,3 +8,4 @@
 
 - Image processing talk by Andrea Bertozzi viewed _en route_ to London last month to discuss DL with jpo &co, deeply affected by Hopfield, CalTech supervisor to David JC Mackay.
   - difficult to process because difficult to think about, RIP.
+  - see: [[Connectionism: entry points]]
