@@ -1,0 +1,6 @@
+__NB__ - this does not seem to belong here, but as something very specifically technical related to {{spin.systems :: ...}} (more its chemical than optic aspect)
+- really don't know what to recommend... the metaphor is too porous to split off but it is literally discussing chemical bonding/electron configuration laws... but all info theory at the end of the day and this is an interdisciplinary effort.
+  - __Note to reader__: with apologies to the reader if they don't like chemistry/physics
+
+Background: 
+- [[LS coupling]] in {{Wikipedia :: `Term symbol [::] Angular_momentum_coupling#LS_coupling [::] Spin_quantum_number#Total_spin_of_an_atom_or_molecule [::] Multiplicity_(chemistry) [::] Hund%27s_rule_of_maximum_multiplicity [::] Hund%27s_rules`}}
