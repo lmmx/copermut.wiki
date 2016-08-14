@@ -1,4 +1,4 @@
-__NB__ - this does not seem to belong here, but as something very specifically technical related to {{spin.systems :: TODO:PROPOSAL}} (more its chemical than optic aspect)
+__NB__ - this does not seem to belong here, but as something very specifically technical related to {{spin.systems :: {{PROPOSAL:TBC}} }} (more its chemical than optic aspect)
 - really don't know what to recommend... the metaphor is too porous to split off but it is literally discussing chemical bonding/electron configuration laws... but all info theory at the end of the day and this is an interdisciplinary effort.
   - __Note to reader__: with apologies to the reader if they don't like chemistry/physics
 
