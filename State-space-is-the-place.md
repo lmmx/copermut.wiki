@@ -4,3 +4,5 @@ __NB__ - this does not seem to belong here, but as something very specifically t
 
 Background: 
 - [[LS coupling]] in {{Wikipedia :: `Term symbol [::] Angular_momentum_coupling#LS_coupling [::] Spin_quantum_number#Total_spin_of_an_atom_or_molecule [::] Multiplicity_(chemistry) [::] Hund%27s_rule_of_maximum_multiplicity [::] Hund%27s_rules`}}
+  - {{queck :: `egg: multiplicitous 1`}}
+    - __NB__ processor will flatten this notation ⇒ [queck :: `egg: multiplicitous 1`]()
