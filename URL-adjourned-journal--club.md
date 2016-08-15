@@ -31,7 +31,7 @@ Rather than reading the research we want to, we give up on the benefits of netwo
 
 - 'Primary point of entry' as in, _attention to the research domain led to joining the 'journal club' in whatever form_ rather than looking for the paper led to this alternative route (thereby arguably from the publisher's view overstepping fair use by individual[s]).
 
-- Without this, great initiatives like [ShortScience](http://www.shortscience.org/about) are too inconvenient
+- Without this, great initiatives like [ShortScience](http://www.shortscience.org/about) can't be applied to biology. Preprints are growing but the majority of our research is inconvenient to access
 
 A paper and notes on it could be shared via tweet along the lines of:
 
