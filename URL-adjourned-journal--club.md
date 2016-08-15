@@ -20,8 +20,12 @@ Rather than reading the research we want to, we give up on the benefits of netwo
 
 ---   
 
-The companies running journals are barely modifying their infrastructure to accomodate the abundance of phones in line with the tech industry, to the point where it seems they do not care for our convenience. This is unacceptable frankly, and so are awkward and out of touch solutions like the "#icanhazpdf" effort to set up email arrangements via Twitter.
-    - Whatever one's opinion on SciHub, it has been effectively criminalised and made inaccessible via some university campus networks (such as mine).
+- Journals are not leading the way when it comes to accomodating mobile users, to say the least
+  - convenience of reading for researchers in transit is not valued.
+
+- Awkward fixes to set up email arrangements / garner emails via Twitter (like the "#icanhazpdf" effort) are not the solution.
+
+- Whatever one's opinion on SciHub, it has been effectively criminalised and made inaccessible via some university campus networks (such as mine) so I don't view that as viable/sustainable.
 
 - A more permissive "virtual journal club" format would be open, and fair use as long as it was the primary source of entry to the provided paper, for researchers' convenience, providing a service that journals should be but are not.
 
