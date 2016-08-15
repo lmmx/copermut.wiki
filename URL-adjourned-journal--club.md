@@ -31,6 +31,4 @@ The companies running journals are barely modifying their infrastructure to acco
 
 A paper and notes on it could be shared via tweet along the lines of:
 
-```
-📝 On optogenetics for drug discovery [with invitation to forum below] https://twitter.com/biochemistries/status/78901234567890 📄 Schizophrenia research forum [invite only] https://github.com/spin-systems/optogenetics-reads/wiki/Optogenetic-and-Chemogenetic-Tools-for-Drug-Discovery-in-Schizophrenia
-```
+> :memo: On optogenetics for drug discovery [with invitation to forum below] https://twitter.com/biochemistries/status/78901234567890 📄 Schizophrenia research forum [invite only] https://github.com/spin-systems/optogenetics-reads/wiki/Optogenetic-and-Chemogenetic-Tools-for-Drug-Discovery-in-Schizophrenia
