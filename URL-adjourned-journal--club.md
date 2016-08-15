@@ -1,3 +1,8 @@
+<!--
+Draft tweet on this (if I come back to it):
+https://github.com/lmmx/draftposts/blob/master/tweet-url-adj-j-club
+-->
+
 I like the idea of a URL-adjourned "virtual journal club" and haven't heard it suggested in discussions of open access _etc._
 
 - those I've seen e.g. [this one](https://twitter.com/seandavis12/status/753561779226210304) in biological research this summer seem needlessly restrictive.  
