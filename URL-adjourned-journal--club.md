@@ -1,0 +1,20 @@
+I like the idea of a URL-adjourned "virtual journal club" and haven't heard it suggested in discussions of open access _etc._
+
+- those I've seen e.g. [this one](https://twitter.com/seandavis12/status/753561779226210304) in biological research this summer seem needlessly restrictive
+- no reason to limit discussion/engagement on the web to a single arbitrary point in time (e.g. this week many will be on their holidays)
+  - therefore paper should be accessible to the journal club not just via short term email/paper handouts
+    - my blog posts from years ago are widely accessed by researchers at research institutions, seeking 'peers' in the literal sense of the word, and importantly in a convenient manner
+    - PDFs are long recognised out of touch, and network/device memory issues will continually hold back researchers leaving us tutting at loading screens rather than finding solutions to the problems we are employed to be. The companies running journals are barely modifying their infrastructure to accomodate the abundance of phones in line with the tech industry, to the point where it seems they do not care for our convenience. This is unacceptable frankly, and so are awkward and out of touch solutions like the "#icanhazpdf" effort to set up email arrangements via Twitter.
+    - Whatever one's opinion on SciHub, it has been effectively criminalised and made inaccessible via some university campus networks (such as mine).
+
+- A more permissive "virtual journal club" format would be open, and fair use as long as it was the primary source of entry to the provided paper, for researchers' convenience, providing a service that journals should be but are not.
+
+- 'Primary point of entry' as in, _attention to the research domain led to joining the 'journal club' in whatever form_ rather than looking for the paper led to this alternative route (thereby arguably from the publisher's view overstepping fair use by individual[s]).
+
+- Without this, great initiatives like [ShortScience](http://www.shortscience.org/about) are too inconvenient
+
+A paper and notes on it could be shared via tweet along the lines of:
+
+```
+📝 On optogenetics for drug discovery [with invitation to forum below] https://twitter.com/biochemistries/status/78901234567890 📄 Schizophrenia research forum [invite only] https://github.com/spin-systems/optogenetics-reads/wiki/Optogenetic-and-Chemogenetic-Tools-for-Drug-Discovery-in-Schizophrenia
+```
