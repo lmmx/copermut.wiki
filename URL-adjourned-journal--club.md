@@ -7,7 +7,20 @@ There's no reason to limit discussion/engagement on the web to a single arbitrar
     - PDFs are long recognised out of touch (there was a [conference](https://sites.google.com/site/beyondthepdf/) about moving past their A4-paper-mimicking inefficiency 5 years ago and nothing has changed)
     - Moreover, network/device memory issues will continually hold back researchers leaving us tutting at loading screens and students without large cloud storage accounts unable to download many to their phones in addition to the pictures, apps etc.
     - this becomes apparent when travelling, as researchers often do for conferences etc.
-    - Result: rather than finding solutions to the problems we are employed to be. The companies running journals are barely modifying their infrastructure to accomodate the abundance of phones in line with the tech industry, to the point where it seems they do not care for our convenience. This is unacceptable frankly, and so are awkward and out of touch solutions like the "#icanhazpdf" effort to set up email arrangements via Twitter.
+
+#### Result 1
+
+Rather than finding solutions to the problems we are employed to be, we waste time accessing the research we want to read.
+
+#### Result 2
+
+Rather than reading the research we want to, we give up on the benefits of network effects, extended trains of thought and brainwaves that turn up on trains, planes and automobiles. Instead we read the usual, only when at a computer, and the pace of research is checked.
+
+- Trains of thought are not just broken off in their prime, but just lost.
+
+---   
+
+The companies running journals are barely modifying their infrastructure to accomodate the abundance of phones in line with the tech industry, to the point where it seems they do not care for our convenience. This is unacceptable frankly, and so are awkward and out of touch solutions like the "#icanhazpdf" effort to set up email arrangements via Twitter.
     - Whatever one's opinion on SciHub, it has been effectively criminalised and made inaccessible via some university campus networks (such as mine).
 
 - A more permissive "virtual journal club" format would be open, and fair use as long as it was the primary source of entry to the provided paper, for researchers' convenience, providing a service that journals should be but are not.
