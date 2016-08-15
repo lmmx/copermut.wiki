@@ -35,4 +35,4 @@ Rather than reading the research we want to, we give up on the benefits of netwo
 
 A paper and notes on it could be shared via tweet along the lines of:
 
-> :memo: On optogenetics for drug discovery [with invitation to forum below] https://twitter.com/biochemistries/status/78901234567890 📄 Schizophrenia research forum [invite only] https://github.com/spin-systems/optogenetics-reads/wiki/Optogenetic-and-Chemogenetic-Tools-for-Drug-Discovery-in-Schizophrenia
+> :memo: On optogenetics for drug discovery [with invitation to forum below] https://github.com/spin-systems/optogenetics-reads/wiki/Optogenetic-and-Chemogenetic-Tools-for-Drug-Discovery-in-Schizophrenia 📄 Optogenetic and Chemogenetic tools for drug discovery in schizophrenia [join the forum to view paper] https://spaces.google.com/space/3836232491762886610/post/Ugw6rXv4AnfT8qTq-Tt4AaABBw/
