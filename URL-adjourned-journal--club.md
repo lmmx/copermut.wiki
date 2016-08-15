@@ -1,7 +1,7 @@
 I like the idea of a URL-adjourned "virtual journal club" and haven't heard it suggested in discussions of open access _etc._
 
 - those I've seen e.g. [this one](https://twitter.com/seandavis12/status/753561779226210304) in biological research this summer seem needlessly restrictive.  
-There's no reason to limit discussion/engagement on the web to a single arbitrary point in time (e.g. this week many will be on their holidays)
+There's no reason to limit discussion/engagement on the web to a single arbitrary point in time (e.g. if I were to post a paper this week many will be on their holidays)
   - therefore paper should be accessible to the journal club not just via short term email/paper handouts
     - my blog posts from years ago are widely accessed by researchers at research institutions, seeking 'peers' in the literal sense of the word, and importantly in a convenient manner
     - PDFs are long recognised out of touch, and network/device memory issues will continually hold back researchers leaving us tutting at loading screens rather than finding solutions to the problems we are employed to be. The companies running journals are barely modifying their infrastructure to accomodate the abundance of phones in line with the tech industry, to the point where it seems they do not care for our convenience. This is unacceptable frankly, and so are awkward and out of touch solutions like the "#icanhazpdf" effort to set up email arrangements via Twitter.
