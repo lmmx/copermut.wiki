@@ -16,7 +16,7 @@ Rather than finding solutions to the problems we are employed to be, we waste ti
 
 Rather than reading the research we want to, we give up on the benefits of network effects, extended trains of thought and brainwaves that turn up on trains, planes and automobiles. Instead we read the usual, only when at a computer, and the pace of research is checked.
 
-- Trains of thought are not just broken off in their prime, but just lost.
+- Trains of thought are not just broken off in their prime, but lost.
 
 ---   
 
