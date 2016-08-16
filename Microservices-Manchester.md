@@ -80,7 +80,7 @@
   - something had to come along: change ready architecture
 - "[Microservices architecture]()"
 
-# What is _microservices architecture_ ?
+### What is _microservices architecture_ ?
 
 - _Isolation_ and _aspiration_
   - aspiration as in "_we will deploy microservices and the world will become better_"
@@ -117,3 +117,32 @@
   - don't go looking at them, just get a platform
   - they will incorporate most of the things
 - Please __don't build your own platform__
+- {Cloud Foundry, Mesos, Kubernetes} are top 3
+  - favourite: ... not really
+    - nicest is Cloud Foundry(?) but also the most expensive
+
+### DevOps
+
+- DevOps is not a tool but a cultural shift
+- Idea with microservices is to enable things to change
+- Applications must move far faster, so reorient teams to enable that kind of behaviour
+
+- DevOps hype cycle
+
+- Continuous delivery
+  - look into if you want to deliver microservices
+  - massive overlap with DevOps
+
+- probably need some kind of framework
+  - enable lots of other things, [micro]service discovery etc
+  - more you use, less you can change runtime you run with
+  - using something that sits more at protocol level as standardisation will allow you to change much more easily
+
+### Service communication
+
+- One of things many people don't think about is communication
+- Don't think about _services_/applications but data, communication
+  - bits in middle far more interesting
+  - just trap data flows: tend not to change over sys lifetime
+    - language stacks, optimisation, etc.
+  - think about service comms first
