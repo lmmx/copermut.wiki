@@ -234,4 +234,4 @@
 
 ### ESB is dead, long live the API gateway
 
-- 
+- API gateways can morph into ESB if not careful
