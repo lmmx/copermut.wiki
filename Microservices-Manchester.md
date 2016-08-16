@@ -235,3 +235,22 @@
 ### ESB is dead, long live the API gateway
 
 - API gateways can morph into ESB if not careful
+- Microservices can register for an interesting pattern
+  - bidding systems: message comes in, can 'bid' for it
+
+### The soft stuff is the hard stuff
+
+- (People are the hard part)
+- [Conway's law](https://en.wikipedia.org/wiki/Conway%27s_law) - systems you build will look a lot like communication structure
+
+- _"We've decided to regorm our teams around squads, chapters and guilds"_
+  - ah... you've cargo culted Spotify
+  - DRIVE: "autonomy, purpose and mastery" by Daniel Pink
+     - [danpink.com/drive-the-summaries/](http://www.danpink.com/drive-the-summaries/)
+- tech is merely a symptom of the organisation
+
+### Empathy: The hidden ingredient in good software development
+
+- Craft Conference is almost too good, too many great talks
+- Daniel Bryant - [_Empathy - The Hidden Ingredient of Good Software Development_](http://ustream.tv/recorded/86154111)
+- systems thinking is really important
