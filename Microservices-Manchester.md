@@ -161,3 +161,4 @@
 ### What is a microservice?
 
 - Applications that fit in your head
+- Agile promised a lot, but delivered project management
