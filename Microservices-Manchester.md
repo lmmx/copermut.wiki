@@ -84,6 +84,8 @@
 
 - _Isolation_ and _aspiration_
   - aspiration as in "_we will deploy microservices and the world will become better_"
+- [microservices.io/patterns/microservices.html](http://microservices.io/patterns/microservices.html)
+- [martinfowler.com/articles/microservices.html](http://martinfowler.com/articles/microservices.html)
 
 ### Architecture vs. design
 
