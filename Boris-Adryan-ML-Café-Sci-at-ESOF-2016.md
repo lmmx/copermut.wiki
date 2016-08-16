@@ -2,6 +2,12 @@
 
 _Machine Learning Café Scientifique with Boris Adryan at ESOF 2016 to be written up here_
 
+![](https://raw.githubusercontent.com/lmmx/shots/b70b93e42cf081a98f7f22deeaaa4ad18c591307/2016/Aug/boris-adryan-machine-learning-caf%C3%A9-scientifique-july-eventbrite-1.png)
+![](https://raw.githubusercontent.com/lmmx/shots/b70b93e42cf081a98f7f22deeaaa4ad18c591307/2016/Aug/boris-adryan-machine-learning-caf%C3%A9-scientifique-july-eventbrite-2.png)
+![](https://raw.githubusercontent.com/lmmx/shots/b70b93e42cf081a98f7f22deeaaa4ad18c591307/2016/Aug/boris-adryan-machine-learning-caf%C3%A9-scientifique-july-eventbrite-3.png)
+
+([via](https://github.com/lmmx/shots/commit/b70b93e42cf081a98f7f22deeaaa4ad18c591307))
+
 ## Post-script
 
 > "Who are we to turn each other's heads?"
