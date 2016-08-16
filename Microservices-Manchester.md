@@ -374,3 +374,11 @@
 - No app scales indefinitely
 - "Monolith in a box", then pull out microservices
 - Scaling is not easy
+
+- O'Reilly, _Building Microservices_ has the concepts not the code
+  - purple "microservice architecture" after appreciated that one
+  - rightward 5 are more general
+
+- service boundaries and interfaces are the hardest things
+
+- DDD book is how to build services
