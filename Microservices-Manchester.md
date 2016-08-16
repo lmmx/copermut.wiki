@@ -288,3 +288,7 @@
   - @mipsytipsy, CraftConf 2016
   - Charity Majors - [DevOps for Developers: Building an Effective Ops Org](http://www.ustream.tv/recorded/86181845)
 
+- bounded contexts: may have some duplication but _contextually relevant_
+  - one model of microservices _breaks encapsulation_
+- DDD
+  - entities; value objects; aggregates and roots
