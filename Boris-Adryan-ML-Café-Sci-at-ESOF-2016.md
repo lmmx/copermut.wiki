@@ -14,6 +14,6 @@ Musing: IoT/M2M renders sensorium⇢porous outlet, early adoption highlights: ex
     - I would suggest the _Google Maps_ app's team would have hoped for such a blurring of intention and circumstance through their nigh-on belligerent notifications on the new feature to share visual experience publicly
     - the point of which: not for personal discoverability in the way legacy of social networks have structured themselves
       - points to deeper structuring of [_socius_](https://en.wikipedia.org/wiki/Socius): tribalism, allyship, civil society, <strike>identification</strike>
-        - __cursory note__: _Socius_ is also the name for genitalia of _Lepidoptera_, seemingly a topic to raise eyebrows but actually very important for theories of biogenesis (development, anatomy, natural history) and taxonomy
-          - <sup><sub>Wikipedia: at time of writing [_Socius_ disambig.](https://en.wikipedia.org/wiki/Socius) ⇢ [Socius (insect anatomy)](https://en.wikipedia.org/w/index.php?title=Socius_(insect_anatomy)&redirect=no) ⇢ [Lepidoptera genitalia](https://en.wikipedia.org/wiki/Lepidoptera_genitalia)</sub></sup>   
-          - <sup>see [[spin.systems/flow/life-models]]</sup>
+        - __cursory note__: _Socius_ is also the name for genitalia of _Lepidoptera_, seemingly a topic to raise eyebrows but actually very important for theories of biogenesis (development, anatomy, natural history) and taxonomy  
+          <sup><sub>※ Wikipedia: at time of writing [_Socius_ disambig.](https://en.wikipedia.org/wiki/Socius) ⇢ [Socius (insect anatomy)](https://en.wikipedia.org/w/index.php?title=Socius_(insect_anatomy)&redirect=no) ⇢ [Lepidoptera genitalia](https://en.wikipedia.org/wiki/Lepidoptera_genitalia)</sub>  
+          ※ see [[spin.systems/flow/life-models]]</sup>
