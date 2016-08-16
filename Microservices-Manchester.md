@@ -155,3 +155,9 @@
 ### Want to know more?
 
 - [@davidthecoder](https://twitter.com/davidthecoder)
+
+## Talk 2. 7 Deadly Sins of Microservices
+
+### What is a microservice?
+
+- Applications that fit in your head
