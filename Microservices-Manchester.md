@@ -54,4 +54,19 @@
 - CAP/“The Cloud” hates you
 - Perfection is a lie
 
-😭 
+  😭 
+
+- Not just cloud: data goes away, racks go away, data centres go away, ...
+
+### “Micro Web Services”
+
+- Resource oriented computing
+
+### “Cloud Native” at _Netflix_
+
+- Microservices are recognisably the same thing as what Netflix do now
+  - all they wanted to do was scale horizontally
+  - started to tread on each others toes
+  - splitting app up
+  - "communicate at runtime, not in code"
+    - led them in same direction to those who cared about the cloud
