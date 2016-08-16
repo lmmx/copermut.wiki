@@ -84,3 +84,19 @@
 
 - _Isolation_ and _aspiration_
   - aspiration as in "_we will deploy microservices and the world will become better_"
+
+### Architecture vs. design
+
+- Not the same: via cardinality check
+  - if asked month apart you will get a different design
+  - seem to be limitless design decisions
+    - ... but limited number of architectures
+    - maybe it's dozens, but not limitless: ∴ must be some difference
+
+### _Architecture is philosophy_
+
+- Set of mental tools used to engage with problem
+- Set of {biases, constraints, thinking tools}
+  - all these things used to engage with problem
+  - not the solution (that's design) it's the route to it
+- Architecture, in software terms, is more a form of philo. than anything else
