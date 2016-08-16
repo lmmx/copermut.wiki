@@ -231,3 +231,7 @@
 - RPC ([Remote procedure call](https://en.wikipedia.org/wiki/Remote_procedure_call)) is not the devil
 - ESB ([Enterprise service bus ](https://en.wikipedia.org/wiki/Enterprise_service_bus)) is dead, long live the ESB
   - tire fire
+
+### ESB is dead, long live the API gateway
+
+- 
