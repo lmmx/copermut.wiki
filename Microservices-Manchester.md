@@ -290,5 +290,34 @@
 
 - bounded contexts: may have some duplication but _contextually relevant_
   - one model of microservices _breaks encapsulation_
-- DDD
+- DDD: [Domain driven design](http://domainlanguage.com/ddd/)
   - entities; value objects; aggregates and roots
+
+- Distributed model: worst of both worlds
+
+- "Blue book and red book"
+  - blue: (Evans) ?
+  > Domain-Driven Design, by Eric Evans, provides a broad framework for making design decisions and a vocabulary for discussing domain design. It is a synthesis of widely accepted best practices along with the author’s own insights and experiences. Projects facing complex domains can use this framework to approach domain-driven design systematically.
+  - red: (Vernon) _domain driven design_
+
+### Context mapping
+
+...
+
+### Choose data stores appropriately
+
+{ See: photo taken 8:41pm } <sup>`TODO:insert photo`</sup>
+
+- Kafka, Neo4j, ...
+- Use different things appropriately
+  - social: graph
+  - highly structured data: ...?
+- seeing relational DBs kicked to kerb for Mongo etc
+- seeing people using Cassanra wrong
+- __Don't build a graph with RDBMS
+  - use Neo4j, Titan etc
+
+- shard data across instances, run processes on shards
+  - parallelise things that otherwise couldn't be
+
+- datagrids, e.g. Hazelcast
