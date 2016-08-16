@@ -18,7 +18,7 @@
 
 ### Petra
 
-- Indiana Jones: Petra was a city on one of the major Roman trade routes
+- Indiana Jones: [Petra](https://en.wikipedia.org/wiki/Petra) was a city on one of the major Roman trade routes
 - Carved city into the rock: Monolithic architecture
 - Earthquake in the region cracked the aquaduct, destroyed the entire city
 
@@ -49,4 +49,9 @@
 - __There is no way of guaranteeing the order__
   - cannot know order will be consistent across 2 sides
 
-!
+### Failure of SOA
+
+- CAP/“The Cloud” hates you
+- Perfection is a lie
+
+😭 
