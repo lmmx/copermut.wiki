@@ -254,3 +254,12 @@
 - Craft Conference is almost too good, too many great talks
 - Daniel Bryant - [_Empathy - The Hidden Ingredient of Good Software Development_](http://ustream.tv/recorded/86154111)
 - systems thinking is really important
+
+### Getting lazy with non-functional requirements
+
+- Need to know some of these things up front
+
+{ See: photo taken 8:28pm } <sup>`TODO:insert photo`</sup>
+
+- It can be costly (or prohibitive) to adapt later
+  - Microservices don't make this easier (sometimes more difficult)
