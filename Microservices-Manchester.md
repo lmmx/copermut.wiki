@@ -263,3 +263,13 @@
 
 - It can be costly (or prohibitive) to adapt later
   - Microservices don't make this easier (sometimes more difficult)
+
+
+### Wrath: blowing up when bad things happen
+
+- _Relase It!_ is an amazing book, Michael Nygard, given to Netflix engineers
+  - circuit breakers, bulk heads, ... and timeouts
+  - _Chaos monkey_: asserting that you've made the right decisions
+    - Simian army, if resilient, pull plug, will work
+      - Google have a team dedicated to this: [_Meet Kripa Krishnan, Google's queen of chaos_](http://uk.businessinsider.com/profile-of-google-disaster-recovery-testing-boss-kripa-krishnan-2016-8)
+
