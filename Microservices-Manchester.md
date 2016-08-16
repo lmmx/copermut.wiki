@@ -368,3 +368,9 @@
 
 - [@danielbryantuk](https://twitter.com/danielbryantuk)
 - [muservicesweekly.com](http://muservicesweekly.com/)
+
+### Q&A
+
+- No app scales indefinitely
+- "Monolith in a box", then pull out microservices
+- Scaling is not easy
