@@ -70,3 +70,17 @@
   - splitting app up
   - "communicate at runtime, not in code"
     - led them in same direction to those who cared about the cloud
+
+### Containerisation
+
+- Docker, Google core is essentially how microservices were born
+  - Google enabled Docker through giving core Google tech
+    - argument over if it really was...
+- Lots of people had similar ideas at similar time
+  - something had to come along: change ready architecture
+- "[Microservices architecture]()"
+
+# What is _microservices architecture_ ?
+
+- _Isolation_ and _aspiration_
+  - aspiration as in "_we will deploy microservices and the world will become better_"
