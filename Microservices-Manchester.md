@@ -146,3 +146,12 @@
   - just trap data flows: tend not to change over sys lifetime
     - language stacks, optimisation, etc.
   - think about service comms first
+
+### Don't assume HTTP
+
+- Can only do certain things, and it's ill-defined
+- Probably where you're going to start, don't assume it's the end
+
+### Want to know more?
+
+- [@davidthecoder](https://twitter.com/davidthecoder)
