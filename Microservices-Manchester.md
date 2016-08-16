@@ -286,5 +286,5 @@
 
 - talk by Charity Majors: bombarded with people claiming "full stack"
   - @mipsytipsy, CraftConf 2016
-  - Charity Majors - [DevOps for Developers: Building an Effective Ops Org
-](http://www.ustream.tv/recorded/86181845)
+  - Charity Majors - [DevOps for Developers: Building an Effective Ops Org](http://www.ustream.tv/recorded/86181845)
+
