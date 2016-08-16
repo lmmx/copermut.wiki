@@ -321,3 +321,22 @@
   - parallelise things that otherwise couldn't be
 
 - datagrids, e.g. Hazelcast
+
+- local verification
+- end-to-end testing
+  - BDD style critical path
+- test pyramid
+  - don't want 'ice cream cone'
+
+### Service virtualisation / API simulation
+
+- virtualise request / response of services
+  - unavailable
+
+- been around for years tbh, but used more in enterprises than smaller dev shops
+
+- Daniel has dzone article, think it's relevant to microservices
+
+- Hoverfly
+
+- Java isn't so good, has to spin up JVM [AWS solves this]
