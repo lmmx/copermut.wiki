@@ -46,3 +46,7 @@
 - Partition Tolerance
   - you need this - this just happens
 - The choice before us is _either_ consistency or availability
+- __There is no way of guaranteeing the order__
+  - cannot know order will be consistent across 2 sides
+
+!
