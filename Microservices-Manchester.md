@@ -210,3 +210,18 @@
 - Microservices are first crack at fitness functions
 - Auditability, configurability, ...
   - count access points, define ideal node on mind map...
+
+- Matches "[your technical documentation should be a graph](https://neo4j.com/blog/technical-documentation-graph/)" by _Structr_ CEO
+
+- Document why you chose things
+
+- Dogmatic: "the spine model" breaks the deadlock
+  - e.g. "I like Docker more" - what is valued
+    - strong toolchain: Docker
+    - security: Docker must run as root, maybe CoreOS more your thing
+    - dogmatic about e.g. language, Java, toolchain, _IntelliJ_, etc etc
+
+### Evaluation: It's easy to be tricked_
+
+- Beware of bias and heuristics
+  - vendors do this all the time, _bait and switch_
