@@ -344,3 +344,27 @@
 - deterministic testing, _chaos monkey_ middleware [e.g. drop every 5th package]
 
 { See: photo taken 8:47pm } <sup>`TODO:insert photo`</sup>
+
+###### "Give me 6 hours to chop down a tree, and I will spend the first 4 sharpening the axe"
+
+- basically business is insane and sometimes that's the right way to be but not usually so... chill
+
+### Responsibilities
+
+- Define responsibilities
+- Architecture
+  - less ivory towers, more _Sim City_ (Sam Newman)
+- DevOps
+  - not a free for all
+  - no fullstack heroes
+
+### Bonus: security
+
+- _AppSec & Microservices_, Sam Newman (Thoughtworks), [OReilly](http://conferences.oreilly.com/software-architecture/engineering-business-us/public/schedule/detail/46889), [Sam's website](http://samnewman.io/talks/appsec-and-microservices/)
+  - well worth watching if publishing microservices and want security
+- [Docker and High Security Microservices: A Summary of Aaron Grattafiori's DockerCon 2016 Talk](https://www.infoq.com/news/2016/08/secure-docker-microservices)
+
+### Fin
+
+- [@danielbryantuk](https://twitter.com/danielbryantuk)
+- [muservicesweekly.com](http://muservicesweekly.com/)
