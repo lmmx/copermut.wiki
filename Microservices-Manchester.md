@@ -156,9 +156,57 @@
 
 - [@davidthecoder](https://twitter.com/davidthecoder)
 
-## Talk 2. 7 Deadly Sins of Microservices
+
+
+
+
+## Talk 2. 7 [More] Deadly Sins of Microservices
+
+- @danielbryantuk
+  - Chief scientist at OpenCredo, SpectoLabs, DMs open
+- original talk online at QCon NYC 2015
+  - on InfoQ
+  - updated to cover things seeing at the meoment
 
 ### What is a microservice?
 
 - Applications that fit in your head
 - Agile promised a lot, but delivered project management
+- Next step will be __refinement of [business] process__
+
+### Previously...
+
+- Microservices are __not__ always a best fit
+- __Evaluation__
+  - new tech is great until it isn't
+  - were often assembling a lot of things
+    - lots of cargo culting, not understanding core principles
+    - principles, practices, not understanding why got to that
+- people are building "mini monoliths"
+  - enterprise tech with an API is not a microservice
+
+- __Always will be limited by slowest rate of change in the system__
+
+- _"Our _mode two_ apps are microservices"_
+
+### Evaluation: Situational awareness
+
+- [Wardley mapping]()
+  - Simon Wardley
+  - value chain mapping
+- Soundcloud did so to reduce time...
+  - Phil Calcado: [How we ended up with microservices](http://philcalcado.com/2015/09/08/how_we_ended_up_with_microservices.html)
+
+### "Communicate the tech vision"
+
+- Assess per serive what the best tech is
+
+- Lambda: "radical agility", slightly buzzwordy but think about things
+
+- "we may not get REST right but this is what we think..."
+
+### Evaluation: Fitness functions
+
+- Microservices are first crack at fitness functions
+- Auditability, configurability, ...
+  - count access points, define ideal node on mind map...
