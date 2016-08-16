@@ -1,4 +1,4 @@
-## 1. Microservices Past and Present
+## Talk 1. Microservices Past and Present
 
 - Was _Past, Present, and Future_, we've had to cut off the future
   - for the future, see us at the bar
@@ -21,3 +21,28 @@
 - Indiana Jones: Petra was a city on one of the major Roman trade routes
 - Carved city into the rock: Monolithic architecture
 - Earthquake in the region cracked the aquaduct, destroyed the entire city
+
+### Agile
+
+- All columns in SQL table will be nullable eventually
+
+### SOA
+
+- SOA: [Service Oriented Architecture](https://en.wikipedia.org/wiki/Service-oriented_architecture)
+- SOA optimises for _efficiency_
+  - reuse not rebuilding
+
+### The Cloud, or “The Cloud”
+
+- Awful way to program
+- Deploy to Amazon then your VM disappears
+- The cloud is awful ∵ _CAP Theorem_
+  - CAP Theorem is nice ∵ one of the few mathematical things you can prove in computing, and is regularly used
+
+### CAP Theorem
+
+- Consistency
+- Availability
+- Partition Tolerance
+  - you need this - this just happens
+- The choice before us is _either_ consistency or availability
