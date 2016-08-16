@@ -225,3 +225,6 @@
 
 - Beware of bias and heuristics
   - vendors do this all the time, _bait and switch_
+- [_Thinking Fast and Slow_](https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow) by his colleague Daniel Kahneman
+  - find himself doing this, clients doing it
+
