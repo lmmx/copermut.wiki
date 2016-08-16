@@ -273,3 +273,11 @@
     - Simian army, if resilient, pull plug, will work
       - Google have a team dedicated to this: [_Meet Kripa Krishnan, Google's queen of chaos_](http://uk.businessinsider.com/profile-of-google-disaster-recovery-testing-boss-kripa-krishnan-2016-8)
 
+- tech pain point: provide series of pain points, series of rollbacks in case they go wrong
+
+- devopstopologies.com
+- @matthewpskelton, @beerops, @sigje
+- Google Site Reliability Engineering, Google's take
+  - but don't cargo cult!
+- Infrastructure as code, (OReilly)
+  - "Continuous delivery book"
