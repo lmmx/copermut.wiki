@@ -340,3 +340,5 @@
 - Hoverfly
 
 - Java isn't so good, has to spin up JVM [AWS solves this]
+
+- deterministic testing, _chaos monkey_ middleware [e.g. drop every 5th package]
