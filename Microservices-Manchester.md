@@ -102,3 +102,18 @@
   - all these things used to engage with problem
   - not the solution (that's design) it's the route to it
 - Architecture, in software terms, is more a form of philo. than anything else
+
+### Microservices philosophy
+
+- Microservices is not a design
+- When you come down to it, you're buying into distributed system
+  - your system is going to explode into lots of pieces
+- Kubernetes, Mesos, CoreOS, etc. are all platforms
+  - some via _PaaS_, some containerisation, but all converging
+
+### What you need
+
+- Service discov, etc.
+  - don't go looking at them, just get a platform
+  - they will incorporate most of the things
+- Please __don't build your own platform__
