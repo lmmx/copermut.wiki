@@ -228,3 +228,6 @@
 - [_Thinking Fast and Slow_](https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow) by his colleague Daniel Kahneman
   - find himself doing this, clients doing it
 
+- RPC ([Remote procedure call](https://en.wikipedia.org/wiki/Remote_procedure_call)) is not the devil
+- ESB ([Enterprise service bus ](https://en.wikipedia.org/wiki/Enterprise_service_bus)) is dead, long live the ESB
+  - tire fire
