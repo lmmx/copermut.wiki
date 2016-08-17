@@ -187,7 +187,7 @@
 
 - __Always will be limited by slowest rate of change in the system__
 
-- _"Our _mode two_ apps are microservices"_
+- "Our _mode two_ apps are microservices"
 
 ### Evaluation: Situational awareness
 
