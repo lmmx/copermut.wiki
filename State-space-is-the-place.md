@@ -6,3 +6,13 @@ Background:
 - [[LS coupling]] in {{Wikipedia :: `Term symbol [::] Angular_momentum_coupling#LS_coupling [::] Spin_quantum_number#Total_spin_of_an_atom_or_molecule [::] Multiplicity_(chemistry) [::] Hund%27s_rule_of_maximum_multiplicity [::] Hund%27s_rules`}}
   - {{queck :: `egg: multiplicitous 1`}}
     - __NB__ processor will flatten this notation ⇒ [queck :: `egg: multiplicitous 1`](https://github.com/lmmx/queck/wiki/egg:-multiplicitous-1)
+
+---
+
+Resolved: new project at [spin.systems](http://spin.systems), an outlet for specifically physical science-related readings, chains of reasoning, & trains of thought
+
+- [optogenetics](https://github.com/spin-systems/optogenetics-reads)
+- [statistics](https://github.com/spin-systems/statistical-reads)
+- [computer vision](https://github.com/spin-systems/vision-reads) (CV)
+- [optics](https://github.com/spin-systems/optics)
+- [general flow; dynamical systems, autotelic](https://github.com/spin-systems/flow)
