@@ -16,3 +16,4 @@ Resolved: new project at [spin.systems](http://spin.systems), an outlet for spec
 - [computer vision](https://github.com/spin-systems/vision-reads) (CV)
 - [optics](https://github.com/spin-systems/optics)
 - [general flow; dynamical systems, autotelic](https://github.com/spin-systems/flow)
+- retained one less structured outlet, [exopore](https://github.com/lmmx/exopore)
