@@ -6,4 +6,5 @@
 - ... services like pelican highlight the nature of a Blog as it exists is of an entity which is produced at a certain point in time despite the fact that we know understanding of scientific subjects is nonlinear ie cannot all be condensed down into consumable packet
 - ... upon thinking about this, and wondering if perhaps we are wrong to think of a graph a social relation on which scientific research is shared rather than the manifold of ever blooming scientific works to be an assessor persistently, 'altogether', _au fur et à mesure_
 - ...lit. to the far and to measure ("to ... gradually"  i.e. progressively)
+
   > in keeping with (progressively),(in sequence)
