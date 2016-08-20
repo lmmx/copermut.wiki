@@ -6,7 +6,9 @@
       - Runs on top of TensorFlow/Theano, so no performance cost to using Keras cf. “lower level” frameworks 
   - Keras = better UX
 
-- [ ] [Why should I care about Keras if I am already using Tensor Flow?](https://www.quora.com/Why-should-I-care-about-Keras-if-I-am-already-using-Tensor-Flow)
+- - -
+
+- [x] [Why should I care about Keras if I am already using Tensor Flow?](https://www.quora.com/Why-should-I-care-about-Keras-if-I-am-already-using-Tensor-Flow)
 
       - Simpler, quicker building/training models in TF, no performance cost ∵ models still run by same engine  
       
@@ -21,6 +23,8 @@
       - [1] [Describing Novel Object Categories without Paired Training Data](https://arxiv.org/abs/1511.05284)  
 
 - A pure TF implementation would spread over multiple files, 100s of lines of codes, and “quite a challenge” to do at all   
+
+- - -
 
 - [ ] [What are some important engineering and design decisions you made in creating Keras?](https://www.quora.com/What-are-some-important-engineering-and-design-decisions-you-made-in-creating-Keras)
 - [ ] [What is your favorite machine learning algorithm?](https://www.quora.com/What-is-your-favorite-machine-learning-algorithm-2)
