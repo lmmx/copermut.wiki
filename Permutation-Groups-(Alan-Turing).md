@@ -1,6 +1,10 @@
 - Numbers correspond to `#` in:
   - [lmmx/shots](https://github.com/lmmx/shots/tree/master/) :: [2016/Aug](https://github.com/lmmx/shots/tree/master/2016/Aug) + filename c-17-`#`-permutation-groups.png
 
+---
+# 32a
+![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Aug/c-17-32a-permutation-groups.png)
+---
 # 3
 ![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Aug/c-17-3-permutation-groups.png)
 # 5
@@ -39,5 +43,3 @@
 ![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Aug/c-17-31-permutation-groups.png)
 # 32
 ![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Aug/c-17-32-permutation-groups.png)
-# 32a
-![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Aug/c-17-32a-permutation-groups.png)
