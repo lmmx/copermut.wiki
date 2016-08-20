@@ -60,7 +60,20 @@
 - [ ] [What are your goals in the long term?](https://www.quora.com/What-are-your-goals-in-the-long-term?no_redirect=1)
 - [ ] [Would an AI that creates algorithms and writes software to solve complex problems be an efficient replacement for programmers?](https://www.quora.com/Would-an-AI-that-creates-algorithms-and-writes-software-to-solve-complex-problems-be-an-efficient-replacement-for-programmers)
 - [ ] [Can Keras be used for shallow/standard machine learning?](https://www.quora.com/Can-Keras-be-used-for-shallow-standard-machine-learning)
-- [ ] [What advice would you give to people studying ML/DL from MOOCs (Udacity, Coursera, edx, MIT Opencourseware) or from books in their own time?](https://www.quora.com/What-advice-would-you-give-to-people-studying-ML-DL-from-MOOCs-Udacity-Coursera-edx-MIT-Opencourseware-or-from-books-in-their-own-time)
+
+- - -
+
+- [x] [What advice would you give to people studying ML/DL from MOOCs (Udacity, Coursera, edx, MIT Opencourseware) or from books in their own time?](https://www.quora.com/What-advice-would-you-give-to-people-studying-ML-DL-from-MOOCs-Udacity-Coursera-edx-MIT-Opencourseware-or-from-books-in-their-own-time)
+
+  - The best way to study ML is along the lines of: 
+    - Get a precise understanding of key lgos, try reimplementing ourself in Numpy (convnet, MLP, LSTM, … ) 
+      - Get familiar with practical applications, look at examples on Keras, modifying them, adapting to new data 
+      - Get a feel for research and real-world with Kaggle competitions 
+      - “At last, you can start reading theoretical books and research apers to develop a more abstract and mathematical understanding of the processes you have been practicing” 
+
+  - “Overall much easier to grok the theoretical side of ML when already familiar with its practice cf. other way around. A sound understandng comes from confrontation with real-world problems, not confrontation with MOOCs and books.”
+
+- - -
 - [ ] [What advice would you give to someone starting a PhD in machine learning on how to achieve strong results?](https://www.quora.com/What-advice-would-you-give-to-someone-starting-a-PhD-in-machine-learning-on-how-to-achieve-strong-results)
 - [ ] [How can the open source community help with developing Keras more?](https://www.quora.com/How-can-the-open-source-community-help-with-developing-Keras-more)
 - [ ] [What's more realistic in the future: a really good understanding how to systematically design neural networks or NNs that build themselves?](https://www.quora.com/Whats-more-realistic-in-the-future-a-really-good-understanding-how-to-systematically-design-neural-networks-or-NNs-that-build-themselves)
