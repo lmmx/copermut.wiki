@@ -9,7 +9,8 @@
 - [ ] [Why should I care about Keras if I am already using Tensor Flow?](https://www.quora.com/Why-should-I-care-about-Keras-if-I-am-already-using-Tensor-Flow)
 
       - Simpler, quicker building/training models in TF, no performance cost ∵ models still run by same engine 
-      &gt; Last week I came across [these two scripts that implement XOR in Keras and TF](https://gist.github.com/cburgdorf/e2fb46e5ad61ed7b9a29029c5cc30134), put together as a “Hello World” by someone trying to learn about neural networks. It sums it all: the Keras version is much easier to read, understand, and write. There is less code overhead and cognitive overhead to working with Keras. 
+
+      > Last week I came across [these two scripts that implement XOR in Keras and TF](https://gist.github.com/cburgdorf/e2fb46e5ad61ed7b9a29029c5cc30134), put together as a “Hello World” by someone trying to learn about neural networks. It sums it all: the Keras version is much easier to read, understand, and write. There is less code overhead and cognitive overhead to working with Keras. 
       - Though: more complicated models, “starker productivity benefits” of Keras 
           - Shines for models heavily weight sharing, for composites of multiple models, multi-task models etc. 
               - E.g. [this reimplementation of the paper "Deep compositional captioning" [1] in ~30 lines of Keras](https://gist.github.com/fchollet/0ecc151189b997fd4400bc2fecf2489f) (written in 15 mins) 
