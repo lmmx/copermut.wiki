@@ -107,6 +107,14 @@
 - [ ] [Have you ever considered building Deep Learning models in Haskell?](https://www.quora.com/Have-you-ever-considered-building-Deep-Learning-models-in-Haskell)
 - [ ] [Starting from scratch, and knowing python and a little numpy, how long does it take for someone to get comfortable with Keras and Theano?](https://www.quora.com/Starting-from-scratch-and-knowing-python-and-a-little-numpy-how-long-does-it-take-for-someone-to-get-comfortable-with-Keras-and-Theano)
 - [ ] [Is the work on DeepMath continuing at Google?](https://www.quora.com/Is-the-work-on-DeepMath-continuing-at-Google)
+ 
+- - -
+
 - [ ] [When do you expect to finish your book?](https://www.quora.com/When-do-you-expect-to-finish-your-book)
+
+  - Q1 2017, in stores end of 2017
+
+- - -
+
 - [ ] [Does using Batch Normalization reduce the capacity of a deep neural network?](https://www.quora.com/Does-using-Batch-Normalization-reduce-the-capacity-of-a-deep-neural-network)
 - [ ] [Is the integration of pre-trained model an important direction forward for Keras/Democratizing AI?](https://www.quora.com/Is-the-integration-of-pre-trained-model-an-important-direction-forward-for-Keras-Democratizing-AI)
