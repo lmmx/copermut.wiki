@@ -1,3 +1,5 @@
+# (?)
+
 logged into 8 computers as a thought experiment... Turing calls uprights what I called 'verticals' http://www.turingarchive.org/viewer/?id=133&title=13
 
 > # `c` `o` `p` `e` `r` `m` `u` `t`
