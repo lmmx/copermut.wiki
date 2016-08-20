@@ -7,7 +7,6 @@ logged into 8 computers as a thought experiment... Turing calls uprights what I 
 
     ![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Aug/SelfConjugatePartitions_1000.gif)
 
----
-![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Aug/c-17-14-permutation-groups.png)
-![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Aug/c-17-19a-permutation-groups.png)
-![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Aug/c-17-20-permutation-groups.png)
+{{`TODO:develop`}}
+
+See: [[Permutation Groups (Alan Turing)]]
