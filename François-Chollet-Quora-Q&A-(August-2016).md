@@ -53,7 +53,24 @@
 
 - - -
 - [ ] [Why did you decide to implement Keras?](https://www.quora.com/Why-did-you-decide-to-implement-Keras)
-- [ ] [Deep Learning is mostly implemented on big data. What are your thoughts on using it on data with limited samples but high dimensions like fMRI?](https://www.quora.com/Deep-Learning-is-mostly-implemented-on-big-data-What-are-your-thoughts-on-using-it-on-data-with-limited-samples-but-high-dimensions-like-fMRI)
+
+- - -
+
+- [x] [Deep Learning is mostly implemented on big data. What are your thoughts on using it on data with limited samples but high dimensions like fMRI?](https://www.quora.com/Deep-Learning-is-mostly-implemented-on-big-data-What-are-your-thoughts-on-using-it-on-data-with-limited-samples-but-high-dimensions-like-fMRI)
+
+  - DL is fundamentally about automatic learning features from raw data, in a setup where __the raw data is assumed noisy and highly unstructured__.
+  - Shallow ML was "like feeding impure gold nuggets into a machine and getting pure gold out" but DL is more like feeding raw dirt... you need a lot more dirt"
+    - the higher the intrinsic dimensionality of your data, the more examples needed to densely sample its manifold
+
+  - some cases where it's possile to learn from "a few" samples but highly dependent on nature of problem and definition of "few"
+
+    - e.g. can train classsifier on 100s or 1000s of samples, best wchieved by fine tuning a net that was previouslt trained n a large dataset of similar images
+      - see: [Building powerful image classification models using very little data](https://blog.keras.io/building-powerful-image-classification-models-using-very-little-data.html)
+
+  - could work on fMRI, but better ask an expert on it.
+
+- - -
+
 - [ ] [Why is it important to democratize machine learning?](https://www.quora.com/Why-is-it-important-to-democratize-machine-learning)
 - [ ] [Do you ever hire undergraduate interns? Is so what academic background do you like them to have?](https://www.quora.com/Do-you-ever-hire-undergraduate-interns-Is-so-what-academic-background-do-you-like-them-to-have)
 - [ ] [What are your long-term career goals?](https://www.quora.com/What-are-your-long-term-career-goals)
@@ -79,9 +96,10 @@
 
   - “Identify an important, under-appreciated problem with high potential impact 
   - Ensure problem an be broken up into smaller intermediate steps that are valuable in themselves, so you can have useful results to show even if you fail to solve the large problem at hand, i.e. make sure ou have a fallback plan. 
-  - The easiest way to achieve “a large impact” is to author the first couple papers in a new subfield of deep learning that is just about to take off. GANs are a good example of this happening in recent memory.
+  - The easiest way to achieve “a large impact” is to author the first couple papers in a new subfield of deep learning that is just about to take off. [GANs](https://www.quora.com/What-are-Generative-Adversarial-Networks) are a good example of this happening in recent memory.
 
 - - -
+
 - [ ] [How can the open source community help with developing Keras more?](https://www.quora.com/How-can-the-open-source-community-help-with-developing-Keras-more)
 - [ ] [What's more realistic in the future: a really good understanding how to systematically design neural networks or NNs that build themselves?](https://www.quora.com/Whats-more-realistic-in-the-future-a-really-good-understanding-how-to-systematically-design-neural-networks-or-NNs-that-build-themselves)
 - [ ] [What is Wysp?](https://www.quora.com/What-is-Wysp)
