@@ -27,11 +27,31 @@
 - - -
 
 - [ ] [What are some important engineering and design decisions you made in creating Keras?](https://www.quora.com/What-are-some-important-engineering-and-design-decisions-you-made-in-creating-Keras)
-- [ ] [What is your favorite machine learning algorithm?](https://www.quora.com/What-is-your-favorite-machine-learning-algorithm-2)
+- [x] [What is your favorite machine learning algorithm?](https://www.quora.com/What-is-your-favorite-machine-learning-algorithm-2)
+
+  - Matrix factorisation: simple, beautiful, dim. Reduction, “and dimensionality reduction is the essence of cognition” 
+    - However, fundamentally shallow, deep NNs will outperform if any kind of supervision labels are available
+
+- - -
+
 - [ ] [Why has Keras been so successful lately at Kaggle competitions?](https://www.quora.com/Why-has-Keras-been-so-successful-lately-at-Kaggle-competitions)
 - [ ] [What is the best way to get started with Deep Learning using Keras?](https://www.quora.com/What-is-the-best-way-to-get-started-with-Deep-Learning-using-Keras)
 - [ ] [Do you recommend using Theano or Tensor Flow as Keras' backend?](https://www.quora.com/Do-you-recommend-using-Theano-or-Tensor-Flow-as-Keras-backend)
-- [ ] [What is the state of distributed learning (multi-GPU and across multiple hosts) in Keras and what are the future plans?](https://www.quora.com/What-is-the-state-of-distributed-learning-multi-GPU-and-across-multiple-hosts-in-Keras-and-what-are-the-future-plans)
+
+- - -
+
+- [x] [What is the state of distributed learning (multi-GPU and across multiple hosts) in Keras and what are the future plans?](https://www.quora.com/What-is-the-state-of-distributed-learning-multi-GPU-and-across-multiple-hosts-in-Keras-and-what-are-the-future-plans)
+
+  - It’s currently possible to do both model-level parallelism (sending diffferent ops in a single net to different devices) and data level parallelism (replicating one model onto different devices processing different batches in parallel, then mergin results) 
+    - Only with the TF backend 
+
+  - In future: unified, user-friendly API to handle both forms of parallelism in Theano/TF with a single codebase…  
+    - For time being, with TF backend, model parallelism is ~ trivial, data paralellism fairly easy 
+    - Must know how to do it in TF (not easy...) 
+
+>  [Here's a blueprint of how to do it](https://gist.github.com/fchollet/2c9b029f505d94e6b8cd7f8a5e244a4e), to be used in conjunction with [this tutorial](https://www.tensorflow.org/versions/r0.10/how_tos/distributed/index.html).
+
+- - -
 - [ ] [Why did you decide to implement Keras?](https://www.quora.com/Why-did-you-decide-to-implement-Keras)
 - [ ] [Deep Learning is mostly implemented on big data. What are your thoughts on using it on data with limited samples but high dimensions like fMRI?](https://www.quora.com/Deep-Learning-is-mostly-implemented-on-big-data-What-are-your-thoughts-on-using-it-on-data-with-limited-samples-but-high-dimensions-like-fMRI)
 - [ ] [Why is it important to democratize machine learning?](https://www.quora.com/Why-is-it-important-to-democratize-machine-learning)
