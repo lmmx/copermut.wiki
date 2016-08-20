@@ -74,7 +74,14 @@
   - “Overall much easier to grok the theoretical side of ML when already familiar with its practice cf. other way around. A sound understandng comes from confrontation with real-world problems, not confrontation with MOOCs and books.”
 
 - - -
-- [ ] [What advice would you give to someone starting a PhD in machine learning on how to achieve strong results?](https://www.quora.com/What-advice-would-you-give-to-someone-starting-a-PhD-in-machine-learning-on-how-to-achieve-strong-results)
+
+- [x] [What advice would you give to someone starting a PhD in machine learning on how to achieve strong results?](https://www.quora.com/What-advice-would-you-give-to-someone-starting-a-PhD-in-machine-learning-on-how-to-achieve-strong-results)
+
+  - “Identify an important, under-appreciated problem with high potential impact 
+  - Ensure problem an be broken up into smaller intermediate steps that are valuable in themselves, so you can have useful results to show even if you fail to solve the large problem at hand, i.e. make sure ou have a fallback plan. 
+  - The easiest way to achieve “a large impact” is to author the first couple papers in a new subfield of deep learning that is just about to take off. GANs are a good example of this happening in recent memory.
+
+- - -
 - [ ] [How can the open source community help with developing Keras more?](https://www.quora.com/How-can-the-open-source-community-help-with-developing-Keras-more)
 - [ ] [What's more realistic in the future: a really good understanding how to systematically design neural networks or NNs that build themselves?](https://www.quora.com/Whats-more-realistic-in-the-future-a-really-good-understanding-how-to-systematically-design-neural-networks-or-NNs-that-build-themselves)
 - [ ] [What is Wysp?](https://www.quora.com/What-is-Wysp)
