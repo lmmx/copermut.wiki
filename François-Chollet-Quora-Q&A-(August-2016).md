@@ -1,4 +1,11 @@
-- [ ] [How does Keras compare to other Deep Learning frameworks like Tensor Flow, Theano, or Torch?](https://www.quora.com/How-does-Keras-compare-to-other-Deep-Learning-frameworks-like-Tensor-Flow-Theano-or-Torch)
+- [x] [How does Keras compare to other Deep Learning frameworks like Tensor Flow, Theano, or Torch?](https://www.quora.com/How-does-Keras-compare-to-other-Deep-Learning-frameworks-like-Tensor-Flow-Theano-or-Torch)
+  - Theano and TensorFlow are very similar as Tensorflow reuses many key ideas laid out in Theano. Both are languages for defining abstract general purpose comp graphs 
+      - Not quite ‘DL frameworks’ and can be used for more than DL! 
+
+  - Keras is an actual DL framework: well-designed API that allows you to build DL models by joining high-level building blocks 
+      - Runs on top of TensorFlow/Theano, so no performance cost to using Keras cf. “lower level” frameworks 
+  - Keras = better UX
+
 - [ ] [Why should I care about Keras if I am already using Tensor Flow?](https://www.quora.com/Why-should-I-care-about-Keras-if-I-am-already-using-Tensor-Flow)
 - [ ] [What are some important engineering and design decisions you made in creating Keras?](https://www.quora.com/What-are-some-important-engineering-and-design-decisions-you-made-in-creating-Keras)
 - [ ] [What is your favorite machine learning algorithm?](https://www.quora.com/What-is-your-favorite-machine-learning-algorithm-2)
