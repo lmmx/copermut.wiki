@@ -23,7 +23,7 @@ Opening "papers" is increasingly separated from a means to go back to source:
   - with this as the status quo, it begins to feel that the simple is asking the impossible. In a just world, we could expect this hugely profitable industry to give scientists greater assistance: making life easy in the form of:
     - mobile accessibility
       - text-to-speech for both convenience and accessibility/disability support,
-      - facilitating off-campus access, perhaps through the existing technology of persistent browser cookies (but I'm guessing these do more to enable user tracking) -- collaboration with services like Pocket [who told me via DM they struggled to communicate with them and were no longer pursuing the issue!]
+      - facilitating off-campus access, perhaps through the existing technology of persistent browser cookies (but as far as I'm aware these are already used, I'm guessing these do more to enable user tracking) -- collaboration with services like Pocket [who told me via DM they struggled to communicate with them and were no longer pursuing the issue!]
       - working with developers to enable new modes of literature access (I don't really know the state of progress here as the area is too polarised for me, personally, to follow its discourse)
 
 ### Related
