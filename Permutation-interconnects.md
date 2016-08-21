@@ -4,5 +4,5 @@
 
 ### Related:
 
-- [[Dimension permutations]]
 - [[Bit permutations]]
+- [[Dimension permutations]] (_Bit-permute/complement permutations_)
