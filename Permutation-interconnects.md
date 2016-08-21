@@ -9,4 +9,4 @@
 
 ## See also:
 
-- [[Permutation Groups (Alan Turing)]]
+- [[Permutation groups (Alan Turing)]]
