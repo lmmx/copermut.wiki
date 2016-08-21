@@ -12,7 +12,7 @@ Opening "papers" is increasingly separated from a means to go back to source:
   - forces user to leave the flow of their reading to open a laptop to get to the link (for services like citation/network exploration etc)
     - or else: wait til they can do - however, very likely to forget the train of thought about the research itself by the time they come to do so
   - Twitter in this example shortens all links to `t.co/`, so it's not possible for the user to retrieve it
-  - personal experience with Chrome/Android - 2 most popular platforms
+  - personal experience with Chrome/Android - 2 most popular platforms, would assume similar on iOS
 
 ## Publishers
 
