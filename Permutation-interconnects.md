@@ -6,3 +6,8 @@
 
 - [[Bit permutations]]
 - [[Dimension permutations]] (_Bit-permute/complement permutations_)
+
+## See also:
+
+- [[Permutation Groups (Alan Turing)]]
+- [[Permutation graphs and copermutations]]
