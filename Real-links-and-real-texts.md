@@ -1,4 +1,4 @@
-Opening "papers" is increasingly separated from a means to go back to source:
+Opening "papers" is increasingly separated from a means to go back to source, and it's frustrating in both senses of the word :expressionless:
 
 ## Web readers
 
