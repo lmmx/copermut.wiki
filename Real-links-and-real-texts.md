@@ -1,8 +1,12 @@
 Opening "papers" is increasingly separated from a means to go back to source:
 
+## Readers
+
 - __PDF.js__ 
   - as leveraged by ferret.ai research-assistive tools, plus access/tracking tools like Readcube etc
   - bookmarkable as the link, but difficult to click to pull out the original PDF URL
+
+## Publishers
 
 - Elsevier timeouts the link
 
