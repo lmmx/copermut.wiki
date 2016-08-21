@@ -10,4 +10,3 @@
 ## See also:
 
 - [[Permutation Groups (Alan Turing)]]
-- [[Permutation graphs and copermutations]]
