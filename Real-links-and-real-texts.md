@@ -1,10 +1,17 @@
 Opening "papers" is increasingly separated from a means to go back to source:
 
-## Readers
+## Web readers
 
 - __PDF.js__ 
   - as leveraged by ferret.ai research-assistive tools, plus access/tracking tools like Readcube etc
   - bookmarkable as the link, but difficult to click to pull out the original PDF URL
+
+## Mobile readers
+
+- Non-browser app defaults for the PDF mimetype (i.e. the file extension's default program setting) can mean you are shuttled from another app's external link (e.g. Twitter) to a PDF, which will open through an external PDF viewer which may have no available link sharing menu option ("copy link", "share")
+  - forces user to leave the flow of their reading to open a laptop/ wait til they can do - very likely to forget the train of thought about the research itself by the time they come to do so.
+  - Twitter in this example shortens all links to `t.co/`, so it's not possible for the user to retrieve it
+  - personal experience with Chrome/Android - 2 most popular platforms
 
 ## Publishers
 
