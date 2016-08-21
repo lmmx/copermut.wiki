@@ -9,7 +9,8 @@ Opening "papers" is increasingly separated from a means to go back to source:
 ## Mobile readers
 
 - Non-browser app defaults for the PDF mimetype (i.e. the file extension's default program setting) can mean you are shuttled from another app's external link (e.g. Twitter) to a PDF, which will open through an external PDF viewer which may have no available link sharing menu option ("copy link", "share")
-  - forces user to leave the flow of their reading to open a laptop/ wait til they can do - very likely to forget the train of thought about the research itself by the time they come to do so.
+  - forces user to leave the flow of their reading to open a laptop to get to the link (for services like citation/network exploration etc)
+    - or else: wait til they can do - however, very likely to forget the train of thought about the research itself by the time they come to do so
   - Twitter in this example shortens all links to `t.co/`, so it's not possible for the user to retrieve it
   - personal experience with Chrome/Android - 2 most popular platforms
 
