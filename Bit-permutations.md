@@ -1,5 +1,7 @@
 Resource: [Bit permutations](http://programming.sirrida.de/bit_perm.html) by [Jasper Neumann](http://programming.sirrida.de/)
 
+{`TODO:annotate`}
+
 ### Code generator
 
 ![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Aug/code-generator-for-bit-permutations.png)
