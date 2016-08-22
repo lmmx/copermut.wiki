@@ -26,8 +26,12 @@ items which can be organized into categories and the
 categories themselves are hierarchically grouped__; items that
 belong to a common category are likely to have common
 attributes, while those within the same subcategory are
-likely to have more common attributes. The RDF data
+likely to have more common attributes. The RDF data (Wilkinson _et al._ 2003)
 also shows that the attributes of similar subjects tend to be
 defined together. This motivates us to find certain subspaces
 which are shared by similar data groups, and to split
 the full space into some lower-dimensional subspaces.
+
+      - Ref: K. Wilkinson, C. Sayers, H.A. Kuno, and D. Reynolds, “Efficient
+RDF Storage and Retrieval in Jena2,” Proc. Int’l Workshop Semantic
+Web and Databases (SWDB), pp. 131-150, 2003. ([pdf](http://www.hpl.hp.com/techreports/2003/HPL-2003-266.pdf))
