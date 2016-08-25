@@ -1,6 +1,5 @@
-<sup>`TODO:look into`</sup>
+There are multiple uses of the word 'copermutation' in the modern day mathematical literature.
 
-No instances of the word "copermutation" on arXiv.
 3 instances found on Google Scholar:
 
 1. Stahl 1991 [Permutation-partition pairs. III. Embedding distributions of linear families of graphs](http://dx.doi.org/10.1016/0095-8956(91)90062-O)
