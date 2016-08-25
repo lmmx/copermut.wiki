@@ -8,6 +8,6 @@ In a series of 3 papers (with an erratum to the 1st corrected in the 2nd), [Saul
 
 > SAUL STAHL, PhD, is Professor of Mathematics at the University of Kansas and a former systems programmer for IBM. He received his MA from the University of California, Berkeley, and his PhD from Western Michigan University. His main field of expertise is combinatorics. In 1986 he received the Carl A. Allendoerfer Award for excellence in expository writing from the Mathematical Association of America.
 
-- [Mathematics Old and New Book by Paul Johnson and Saul Stahl](
+- [Mathematics Old and New Book by Paul Johnson and Saul Stahl](https://www.amazon.co.uk/Mathematics-Old-New-Dover-Books/dp/048680738X)
 
 ![](https://raw.githubusercontent.com/lmmx/shots/master/2016/Aug/stahl-old-and-new-forthcoming-2016.png)
