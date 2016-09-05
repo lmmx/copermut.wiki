@@ -20,3 +20,5 @@
     - 1:32pm to 3:45pm maximum difference: may have seen original tweet a short while after being sent... perhaps more like 1hr, 1hr30m diff?
 
 (...vague sense that above calculation is relevant to that which it discusses)
+
+NB: more hypothetical/theoretical than the identitarian focus of the tweet being responded to, more signal processing / information theoretical notion but obviously application domain is open
