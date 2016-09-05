@@ -105,6 +105,6 @@ and so on
 :confused:   
 info theory is so strange
 
-- Deleted because given length restrictions may be alarming
+- Deleted because given length restrictions may be alarming (may appear to be cry for help rather than casual musing)
   - Immediate systems necessitate immediate action from their participants in a lot of ways
     - This may well be responsible for detrimental aspects in many cases
