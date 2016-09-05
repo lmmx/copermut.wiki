@@ -29,6 +29,10 @@
       - perhaps more like 1hr, 1hr30m diff?
 
 - (...vague sense that above calculation is relevant to that which it discusses)
+  - i.e. temporal signalling in which state is not changed but delay imposed
+  - __vague guess:__
+    - ergodicity: invariance in dynamical system
+    - dynamical state: oscillations are created in miRNA-imposed decay inducing delay in a system of gene regulation
 
 - __NB__: more hypothetical/theoretical than the identitarian focus of the tweet being responded to
   - more signal processing / information theoretical notion but obviously application domain is open
