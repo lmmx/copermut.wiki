@@ -14,4 +14,9 @@
 
 - Perhaps, could be used for a form of computation wherein change of state does not impart any information — i.e., the feed is not being monitored for revision — but [think: extremely simple signalling model] only the switch between __order__ of items is indicative
 
-\* background: 'musing about what a fully auto-system w/ human input/agency restricted to e.g. images would be like… mutual info' -- [via Twitter](https://twitter.com/permutans/status/772923955413970944) - tweet sent a while after being typed out [just hit send, though written just after the idea arose]
+\* background: 'musing about what a fully auto-system w/ human input/agency restricted to e.g. images would be like… mutual info' -- [via Twitter](https://twitter.com/permutans/status/772923955413970944) - tweet sent a while after being typed out 
+- just hit send, though written just after the idea arose
+  - tweet time difference ~2hrs
+    - 1:32pm to 3:45pm maximum difference: may have seen original tweet a short while after being sent... perhaps more like 1hr, 1hr30m diff?
+
+(...vague sense that above calculation is relevant to that which it discusses)
