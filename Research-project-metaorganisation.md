@@ -1,7 +1,6 @@
 - Background: [?]
-- 
 
-Research project metaorganisation: in 8 parts, 2 of which are actualy enclosing a senary inside,
+Research project metaorganisation: in 8 parts, 2 of which are actually enclosing a senary inside,
 
 - To set the senary,
   - _i.e._ a 6-partite organisational code, code in the sense of practical data structure open to consistent interpretation, as 'algorithm' is equivalent to 'data structure'
