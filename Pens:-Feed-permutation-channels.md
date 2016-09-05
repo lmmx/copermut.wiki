@@ -1,3 +1,5 @@
+\*
+
 - If an RSS feed 'consumes' a post before it is finished (in draft) then it can be fed something, then the original deleted
 - This represents a storage medium
   - This represents a channel
@@ -11,3 +13,5 @@
 ## Extension
 
 - Perhaps, could be used for a form of computation wherein change of state does not impart any information — i.e., the feed is not being monitored for revision — but [think: extremely simple signalling model] only the switch between __order__ of items is indicative
+
+\* background: 'musing about what a fully auto-system w/ human input/agency restricted to e.g. images would be like… mutual info' -- [via Twitter](https://twitter.com/permutans/status/772923955413970944) - tweet sent a while after being typed out [just hit send, though written just after the idea arose]
