@@ -1,5 +1,4 @@
 - Background: [?]
-- 
 
 Research project metaorganisation: in 8 parts, 2 of which are actualy enclosing a senary inside,
 
