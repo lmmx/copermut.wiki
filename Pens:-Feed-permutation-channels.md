@@ -32,6 +32,14 @@
   - i.e. temporal signalling in which state is not changed but delay imposed
   - __vague guess:__
     - ergodicity: invariance in dynamical system
+      - message invariant (i.e. tweet pre-composed, in this case because just happened not to send)
+        - other messages may be pre-composed in the sense of pre-specified
+        - systems like _Buffer_ (app) permit pre-specification of e.g. marketing campaigns, or some academics [erroneously imo] believe it's better to wait to send papers etc. at 'suitable time' [essentially impose delay on readers]
+          - ...imagine if histone modifiers were to act in kind...
+            - [flippant example, undoubtedly they may well do]
+          - relevance of analogy: a system which __foregoes agency__ in the process of construction
+            - in place of agency there is: ...
+            - (...incompletion, i.e. channelling)
     - dynamical state: oscillations are created in miRNA-imposed decay inducing delay in a system of gene regulation
 
 - __NB__: more hypothetical/theoretical than the identitarian focus of the tweet being responded to
