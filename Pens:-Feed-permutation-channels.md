@@ -105,6 +105,8 @@ and so on
 :confused:   
 info theory is so strange
 
-- Deleted because given length restrictions may be alarming (may appear to be cry for help rather than casual musing)
+- Deleted because given length restrictions may be alarming
+  - May appear to be cry for help rather than casual musing
+    - Boltzmann's suicidal ideation can only be discussed in the context of slow-moving media like blogs etc. I suppose [earlier tonight - [http://biochemistri.es/ideators](http://biochemistri.es/ideators)]
   - Immediate systems necessitate immediate action from their participants in a lot of ways
     - This may well be responsible for detrimental aspects in many cases
