@@ -115,4 +115,4 @@ info theory is so strange
 - Effect of the above: restrict __edition__ to localhost, then preview to local network [GitHub wiki on my account] then back to localhost to pass Wiki repo files to website repo (not possible via GH web interface) then push to live website
   - decoupling of edits at least for a delay period, but _eventually consistent_, as Christoph discusses with addition of _distributed_
     - ["Distributed, Eventually Consistent Computations" by Christopher Meiklejohn](https://www.youtube.com/watch?v=lsKaNDj4TrE)
-      - see [[_Lasp Selective Hearing model_]]
+      - see _[[Lasp Selective Hearing model]]_
