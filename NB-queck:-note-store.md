@@ -1,0 +1,1 @@
+Just realised I've got to use the unspoken alternative to the monopoly, and develop @QueckApp through @DuckDuckGo… https://duckduckgo.com/api
